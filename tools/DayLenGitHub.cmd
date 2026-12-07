@@ -12,7 +12,10 @@ if not exist ".git" (
   git init
   git branch -M main
   git remote add origin https://github.com/minhnhatvn21/tinichword.git
+  git fetch origin
+  git reset origin/main
 )
+git pull --no-rebase origin main
 git config user.name >nul 2>nul || git config user.name "minhnhatvn21"
 git config user.email >nul 2>nul || git config user.email "minhnhatvn21@users.noreply.github.com"
 git add -A
