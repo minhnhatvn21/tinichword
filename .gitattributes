@@ -1,0 +1,11 @@
+# Giu nguyen byte (CRLF/BOM) cho ma VBA, PowerShell, C#
+*.bas -text
+*.vba -text
+*.ps1 -text
+*.cmd -text
+*.cs -text
+*.txt -text
+*.xml -text
+*.manifest -text
+*.png binary
+*.ico binary

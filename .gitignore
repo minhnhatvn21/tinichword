@@ -1,0 +1,19 @@
+# Sản phẩm build - đưa lên GitHub Releases, không commit
+*.exe
+*.dotm
+installer/build/
+installer/build.rsp
+backup*/
+_backup*/
+
+# Tệp tạm / cá nhân
+*.log
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Bí mật - tuyệt đối không commit
+*.key
+secrets*.txt
+gemini-config*

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- WordFix Pro AI 2.3 - Tác giả: Phạm Bá Nhật Minh (THPT Đắk Mil, Tỉnh Lâm Đồng - SĐT: 0935983240) -->
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+  <ribbon>
+    <tabs>
+      <tab id="WFP_Tab" label="WordFix Pro">
+        <group id="WFP_Group" label="Sửa bố cục &amp; Khoảng trắng">
+          <button id="WFP_Safe" label="Sửa phân trang bảng" size="large" image="imgTableFix" onAction="WFU_OnAction" tag="WordFixProModule.WFP_RibbonSafe" screentip="Sửa lỗi bảng nhảy trang để trống" supertip="Khắc phục bảng tự đẩy sang trang mới gây khoảng trống lớn. Giữ nguyên dấu ngắt trang thủ công và hàng tiêu đề lặp của bảng. Không tự lưu tài liệu."/>
+          <button id="WFP_Deep" label="Sửa chuyên sâu" size="large" image="imgDeepFix" onAction="WFU_OnAction" tag="WordFixProModule.WFP_RibbonDeep" screentip="Đặt lại phân trang toàn văn bản" supertip="Đặt lại thuộc tính phân trang đoạn văn và bảng (giữ thông minh thuộc tính Heading), tùy chọn xóa ngắt trang thủ công và lặp tiêu đề bảng. Không xóa Section Break."/>
+          <button id="WFP_CleanSpace" label="Xóa khoảng trắng thừa" size="large" image="imgCleanSpace" onAction="WFU_OnAction" tag="WordFixProModule.WFP_RibbonCleanSpaces" screentip="Chuẩn hóa khoảng trắng &amp; dấu câu" supertip="Xóa nhiều dấu cách liên tiếp, khoảng trắng đầu/cuối đoạn, khoảng trắng thừa trước dấu câu (, . ; : ! ?) và gom dòng trống thừa. Áp dụng cả đầu trang, chân trang, hộp văn bản, chú thích. Hoàn tác nhanh bằng Ctrl+Z."/>
+          <button id="WFP_ND30" label="Chuẩn hóa NĐ30" size="large" image="imgND30" onAction="WFU_OnAction" tag="WordFixProModule.WFP_RibbonND30" screentip="Chuẩn hóa thể thức văn bản theo Nghị định 30/2020/NĐ-CP" supertip="Đặt khổ A4, lề 2-2-3-1,5 cm, phông Times New Roman 13/14, căn đều, thụt đầu dòng 1,27 cm, cách đoạn 6 pt cho đoạn nội dung. Không đổi tiêu đề, bảng, danh sách. Hoàn tác bằng Ctrl+Z."/>
+        </group>
+        <group id="WFP_AIGroup" label="Gemini AI tiếng Việt">
+          <button id="WFP_AISelected" label="Soát lỗi vùng chọn" size="large" image="imgAISelection" onAction="WFU_OnAction" tag="WordFixAIModule.WFP_AISelection" screentip="AI soát lỗi đoạn đang bôi đen" supertip="Gửi đoạn văn bản đang chọn tới Gemini AI để phát hiện lỗi chính tả, dấu thanh và lỗi đánh máy. Hiển thị bảng duyệt lỗi trực quan trước khi sửa."/>
+          <button id="WFP_AIAll" label="Soát lỗi toàn bài" size="large" image="imgAIDocument" onAction="WFU_OnAction" tag="WordFixAIModule.WFP_AIDocument" screentip="AI soát lỗi toàn bộ tài liệu" supertip="Tự động chia nhóm và soát lỗi chính tả tiếng Việt cho toàn bộ nội dung chính (kể cả bảng). Lỗi giống nhau được gom để sửa hàng loạt; có danh sách từ bỏ qua cho tên riêng, thuật ngữ."/>
+          <button id="WFP_AIConfig" label="Cấu hình Gemini" size="large" image="imgGeminiConfig" onAction="WFU_OnAction" tag="WordFixAIModule.WFP_AISettings" screentip="Cài đặt API Key &amp; Model Gemini" supertip="Nhập API key Google Gemini (mã hóa an toàn theo tài khoản Windows), chọn hoặc tải danh sách model khả dụng và thử kết nối."/>
+        </group>
+        <group id="WFP_TplGroup" label="Mẫu văn bản">
+          <button id="WFP_Templates" label="Mẫu văn bản" size="large" image="imgTemplates" onAction="WFU_OnAction" tag="WordFixTemplatesModule.WFP_RibbonTemplates" screentip="Kho 100 mẫu văn bản thông dụng" supertip="Đơn từ, kế hoạch, biên bản, báo cáo, quyết định, tờ trình, thông báo, giấy mời... cho giáo viên, ban giám hiệu, nhà trường. Tìm kiếm có dấu hoặc không dấu, xem trước, tạo văn bản mới hoặc chèn vào vị trí con trỏ theo thể thức NĐ30. Lưu được mẫu riêng của bạn."/>
+          <button id="WFP_UnitInfo" label="Thông tin đơn vị" size="large" image="imgUnitInfo" onAction="WFU_OnAction" tag="WordFixTemplatesModule.WFP_RibbonUnitInfo" screentip="Cấu hình thông tin đơn vị và cá nhân" supertip="Cơ quan chủ quản, tên trường, địa danh, hiệu trưởng, họ tên, chức vụ, tổ chuyên môn, môn giảng dạy, lớp chủ nhiệm... để tự điền vào mẫu văn bản."/>
+        </group>
+        <group id="WFP_InfoGroup" label="Thông tin &amp; Hỗ trợ">
+          <button id="WFP_Info" label="Hướng dẫn" size="large" image="imgHelpGuide" onAction="WFU_OnAction" tag="WordFixProModule.WFP_RibbonInfo" screentip="Hướng dẫn sử dụng WordFix Pro" supertip="Mở cửa sổ hướng dẫn chi tiết từng chức năng sửa bảng, xóa khoảng trắng và mẹo dùng Gemini AI hiệu quả."/>
+          <button id="WFP_Author" label="Tác giả" size="large" image="imgAuthorInfo" onAction="WFU_OnAction" tag="WordFixProModule.WFP_RibbonAuthor" screentip="Thông tin tác giả &amp; bản quyền" supertip="Tác giả: Phạm Bá Nhật Minh — Trường THPT Đắk Mil, Tỉnh Lâm Đồng — SĐT/Zalo: 0935983240."/>
+          <button id="WFU_CheckUpdate" label="Kiểm tra cập nhật" size="large" imageMso="Refresh" onAction="WFU_RibbonCheckUpdate" screentip="Kiểm tra phiên bản mới" supertip="Kiểm tra trên máy chủ xem đã có phiên bản WordFix Pro mới chưa. Tiện ích cũng tự kiểm tra mỗi ngày một lần."/>
+          <button id="WFU_Privacy" label="Thống kê ẩn danh" size="large" imageMso="ChartInsert" onAction="WFU_RibbonPrivacy" screentip="Bật/tắt gửi thống kê sử dụng ẩn danh" supertip="Xem dữ liệu được gửi (không gồm nội dung tài liệu hay API key) và bật/tắt gửi thống kê."/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

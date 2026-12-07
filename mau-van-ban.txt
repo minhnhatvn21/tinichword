@@ -1,0 +1,1879 @@
+﻿# WordFix Pro - Kho mau van ban (UTF-8). Moi mau bat dau bang dong: @@ Ten mau | Nhom | tu khoa
+# Truong giu cho: {COQUAN} {TRUONG} {TRUONG_VT} {DIADANH} {HIEUTRUONG} {HOTEN} {CHUCVU} {TO} {MON} {LOP} {SDT} {EMAIL} {NGAY} {NAM} {NAMHOC}
+
+@@ Đơn xin nghỉ phép năm | Đơn từ cá nhân | nghi phep, phep nam, xin nghi
+#QH
+#T: ĐƠN XIN NGHỈ PHÉP
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}
+Chức vụ: {CHUCVU}; Tổ chuyên môn: {TO}; Môn giảng dạy: {MON}.
+Nay tôi làm đơn này kính đề nghị Hiệu trưởng cho tôi được nghỉ phép năm {NAM} từ ngày …/…/{NAM} đến hết ngày …/…/{NAM} (tổng số … ngày).
+Lý do: ……………………………………………………………………………
+Nơi nghỉ phép: ……………………………………………………………………
+Trong thời gian nghỉ, tôi đã bàn giao công việc cho đồng chí ………………… và đảm bảo không ảnh hưởng đến công tác chung của nhà trường. Tôi xin cam kết trở lại làm việc đúng thời hạn.
+Kính mong Hiệu trưởng xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: Ý KIẾN CỦA HIỆU TRƯỞNG|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn xin nghỉ ốm | Đơn từ cá nhân | nghi om, om dau, benh, nghi benh
+#QH
+#T: ĐƠN XIN NGHỈ ỐM
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Chức vụ: {CHUCVU}; Tổ: {TO}.
+Do bị ốm (……………………………………………), theo chỉ định của cơ sở y tế ……………………, tôi làm đơn này kính đề nghị Hiệu trưởng cho tôi được nghỉ ốm từ ngày …/…/{NAM} đến hết ngày …/…/{NAM}.
+Kèm theo đơn: Giấy ra viện/Giấy chứng nhận nghỉ việc hưởng BHXH (nếu có).
+Các tiết dạy trong thời gian nghỉ, tôi đã đề nghị tổ chuyên môn bố trí dạy thay. Tôi xin cam kết đi làm lại ngay khi sức khỏe ổn định.
+Kính mong Hiệu trưởng xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA TỔ TRƯỞNG|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn xin nghỉ việc riêng | Đơn từ cá nhân | nghi viec rieng, viec gia dinh, hieu hy
+#QH
+#T: ĐƠN XIN NGHỈ VIỆC RIÊNG
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Chức vụ: {CHUCVU}; Tổ: {TO}.
+Căn cứ Điều 115 Bộ luật Lao động năm 2019 về nghỉ việc riêng, tôi làm đơn này kính đề nghị Hiệu trưởng cho tôi được nghỉ việc riêng có hưởng lương … ngày, từ ngày …/…/{NAM} đến hết ngày …/…/{NAM}.
+Lý do: ………………………………………………………………………… (kết hôn/con kết hôn/việc tang …).
+Tôi đã sắp xếp người dạy thay và bàn giao công việc đầy đủ.
+Kính mong Hiệu trưởng xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: Ý KIẾN CỦA HIỆU TRƯỞNG|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn xin nghỉ không hưởng lương | Đơn từ cá nhân | nghi khong luong
+#QH
+#T: ĐƠN XIN NGHỈ KHÔNG HƯỞNG LƯƠNG
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Chức vụ: {CHUCVU}; Tổ: {TO}.
+Vì lý do: ……………………………………………………………………………, tôi làm đơn này kính đề nghị Hiệu trưởng cho tôi được nghỉ không hưởng lương từ ngày …/…/{NAM} đến hết ngày …/…/{NAM} (… ngày).
+Tôi xin cam kết hoàn thành bàn giao công việc trước khi nghỉ, tự đóng các khoản bảo hiểm theo quy định (nếu có) và trở lại làm việc đúng thời hạn.
+Kính mong Hiệu trưởng xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: Ý KIẾN CỦA HIỆU TRƯỞNG|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn xin nghỉ thai sản | Đơn từ cá nhân | thai san, sinh con, nghi de
+#QH
+#T: ĐƠN XIN NGHỈ THAI SẢN
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Chức vụ: {CHUCVU}; Tổ: {TO}.
+Số sổ BHXH: ……………………… Dự kiến ngày sinh: …/…/{NAM}.
+Căn cứ Luật Bảo hiểm xã hội hiện hành, tôi làm đơn này kính đề nghị Hiệu trưởng cho tôi được nghỉ chế độ thai sản 06 tháng, từ ngày …/…/{NAM} đến hết ngày …/…/……
+Tôi sẽ nộp đầy đủ hồ sơ hưởng chế độ thai sản (giấy khai sinh/giấy chứng sinh của con) theo quy định và bàn giao công việc, hồ sơ chuyên môn cho tổ.
+Kính mong Hiệu trưởng xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: Ý KIẾN CỦA HIỆU TRƯỞNG|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn xin chuyển công tác | Đơn từ cá nhân | chuyen cong tac, thuyen chuyen, dieu dong
+#QH
+#T: ĐƠN XIN CHUYỂN CÔNG TÁC
+#K: Kính gửi: - Hiệu trưởng {TRUONG};
+#K: - Thủ trưởng cơ quan quản lý ……………………………
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……
+Trình độ chuyên môn: ………………………; Môn giảng dạy: {MON}.
+Hiện đang công tác tại: {TRUONG}, từ năm ……; Hạng chức danh nghề nghiệp: ……………
+Nay tôi làm đơn này xin được chuyển công tác đến: ………………………………………………
+Lý do: …………………………………………………………………………………………
+Tôi xin cam kết hoàn thành nhiệm vụ được giao, bàn giao đầy đủ hồ sơ, công việc trước khi chuyển công tác.
+Kính mong các cấp lãnh đạo xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: Ý KIẾN CỦA HIỆU TRƯỞNG|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn xin thôi việc | Đơn từ cá nhân | thoi viec, nghi viec, cham dut hop dong
+#QH
+#T: ĐƠN XIN THÔI VIỆC
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Chức vụ: {CHUCVU}; Tổ: {TO}.
+Thời gian công tác tại đơn vị: từ ngày …/…/…… đến nay.
+Vì lý do: ……………………………………………………………………………, tôi làm đơn này kính đề nghị Hiệu trưởng xem xét cho tôi được thôi việc kể từ ngày …/…/{NAM}.
+Tôi xin cam kết bàn giao đầy đủ công việc, hồ sơ, tài sản được giao và thực hiện đúng các quy định về thời hạn báo trước theo hợp đồng/quy định hiện hành.
+Kính mong Hiệu trưởng xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn xin đi học nâng cao trình độ | Đơn từ cá nhân | di hoc, thac si, boi duong, dao tao
+#QH
+#T: ĐƠN XIN ĐI HỌC
+#S: (Nâng cao trình độ chuyên môn, nghiệp vụ)
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Chức vụ: {CHUCVU}; Môn giảng dạy: {MON}.
+Trình độ chuyên môn hiện nay: ……………………………
+Tôi đã trúng tuyển/được cử tham gia khóa học: ………………………………………… tại ……………………………, hình thức đào tạo: …………………, thời gian từ …/…/{NAM} đến …/…/……
+Tôi làm đơn này kính đề nghị Hiệu trưởng cho phép tôi tham gia khóa học. Trong thời gian đi học, tôi cam kết sắp xếp hợp lý để không ảnh hưởng đến nhiệm vụ giảng dạy và chấp hành nghiêm quy định về đào tạo, bồi dưỡng viên chức.
+Kính mong Hiệu trưởng xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: Ý KIẾN CỦA HIỆU TRƯỞNG|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn đề nghị xác nhận | Đơn từ cá nhân | xac nhan, de nghi xac nhan, cong tac
+#QH
+#T: ĐƠN ĐỀ NGHỊ XÁC NHẬN
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……
+Số CCCD: ……………………… cấp ngày …/…/…… tại ……………………
+Chức vụ/đơn vị: {CHUCVU} - {TRUONG}.
+Tôi làm đơn này kính đề nghị Hiệu trưởng xác nhận nội dung sau: ……………………………………………………………………………………………
+Mục đích xác nhận: ……………………………………………………………………
+Tôi xin cam đoan những nội dung trên là đúng sự thật và chịu trách nhiệm trước pháp luật.
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA ĐƠN VỊ|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn đề nghị (mẫu chung) | Đơn từ cá nhân | don de nghi, kien nghi, giai quyet che do
+#QH
+#T: ĐƠN ĐỀ NGHỊ
+#S: V/v ……………………………………………
+#K: Kính gửi: ……………………………………………
+Tôi tên là: {HOTEN}; Chức vụ: {CHUCVU}; Đơn vị: {TRUONG}.
+Điện thoại: {SDT}; Email: {EMAIL}.
+Tôi làm đơn này trình bày với ………………… nội dung như sau:
+……………………………………………………………………………………………………
+Đề nghị: ………………………………………………………………………………………
+Hồ sơ kèm theo: …………………………………………………………………………
+Kính mong ………………… xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Kế hoạch năm học của nhà trường | Kế hoạch | ke hoach nam hoc, nhiem vu nam hoc, truong
+#HD: Số: …/KH-{TRUONG_VT}
+#T: KẾ HOẠCH
+#S: Thực hiện nhiệm vụ năm học {NAMHOC}
+Căn cứ Kế hoạch thời gian năm học {NAMHOC} của Ủy ban nhân dân tỉnh; Căn cứ hướng dẫn thực hiện nhiệm vụ năm học {NAMHOC} của Sở Giáo dục và Đào tạo;
+Căn cứ tình hình thực tế của đơn vị, {TRUONG} xây dựng Kế hoạch thực hiện nhiệm vụ năm học {NAMHOC} như sau:
+#H: I. ĐẶC ĐIỂM TÌNH HÌNH
+1. Thuận lợi: ……………………………………………………………………
+2. Khó khăn: ……………………………………………………………………
+3. Quy mô: Tổng số lớp: …; học sinh: …; cán bộ, giáo viên, nhân viên: …
+#H: II. MỤC TIÊU, CHỈ TIÊU
+1. Mục tiêu chung: ……………………………………………………………
+2. Chỉ tiêu cụ thể: Tỷ lệ học sinh lên lớp …%; tốt nghiệp …%; học sinh giỏi cấp tỉnh … giải; giáo viên dạy giỏi … đồng chí.
+#H: III. NHIỆM VỤ VÀ GIẢI PHÁP
+1. Thực hiện chương trình giáo dục phổ thông 2018: ……………………
+2. Nâng cao chất lượng đội ngũ: ………………………………………………
+3. Đổi mới kiểm tra, đánh giá; chuyển đổi số trong dạy học và quản lý: ……
+4. Công tác giáo dục đạo đức, kỹ năng sống, an toàn trường học: ……………
+5. Cơ sở vật chất, xã hội hóa giáo dục: ………………………………………
+#H: IV. TỔ CHỨC THỰC HIỆN
+1. Ban giám hiệu: ……; 2. Tổ chuyên môn: ……; 3. Giáo viên chủ nhiệm, giáo viên bộ môn: ……; 4. Các đoàn thể: ……
+#H: V. KẾ HOẠCH THEO THÁNG
+#TB: Tháng|Nội dung công việc trọng tâm|Người phụ trách
+#TB: 8, 9/{NAM}|……………………|……
+#TB: 10/{NAM}|……………………|……
+#TB: 11/{NAM}|……………………|……
+Trên đây là Kế hoạch thực hiện nhiệm vụ năm học {NAMHOC} của {TRUONG}. Đề nghị các tổ, bộ phận và cá nhân nghiêm túc triển khai thực hiện./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Sở GD&ĐT (để b/c);- Các tổ, bộ phận (để t/h);- Lưu: VT.
+
+@@ Kế hoạch tổ chuyên môn | Kế hoạch | ke hoach to, to chuyen mon, sinh hoat to
+#HD2: TỔ {TO}|Số: …/KH-TCM
+#T: KẾ HOẠCH HOẠT ĐỘNG TỔ CHUYÊN MÔN
+#S: Năm học {NAMHOC}
+Căn cứ Kế hoạch thực hiện nhiệm vụ năm học {NAMHOC} của {TRUONG}; căn cứ tình hình thực tế của tổ, Tổ {TO} xây dựng kế hoạch hoạt động như sau:
+#H: I. ĐẶC ĐIỂM TÌNH HÌNH
+1. Số lượng thành viên: … đồng chí; trình độ: ………
+2. Thuận lợi: ……………………; 3. Khó khăn: ……………………
+#H: II. NHIỆM VỤ VÀ CHỈ TIÊU
+1. Xây dựng và thực hiện kế hoạch dạy học các môn theo Công văn 5512/BGDĐT-GDTrH.
+2. Sinh hoạt chuyên môn theo nghiên cứu bài học: tối thiểu 2 lần/tháng.
+3. Chỉ tiêu: Dự giờ … tiết/GV/học kỳ; thao giảng … tiết; chuyên đề … chuyên đề; học sinh giỏi … giải; sáng kiến … đề tài.
+#H: III. BIỆN PHÁP THỰC HIỆN
+……………………………………………………………………………………………
+#H: IV. KẾ HOẠCH CỤ THỂ TỪNG THÁNG
+#TB: Thời gian|Nội dung|Người thực hiện|Ghi chú
+#TB: Tháng 9|……………………|……|
+#TB: Tháng 10|……………………|……|
+#TB: Tháng 11|……………………|……|
+#KY2: DUYỆT CỦA HIỆU TRƯỞNG|TỔ TRƯỞNG={HOTEN}
+
+@@ Kế hoạch cá nhân của giáo viên | Kế hoạch | ke hoach ca nhan, giao vien, tu boi duong
+#QH
+#T: KẾ HOẠCH CÁ NHÂN
+#S: Năm học {NAMHOC}
+Họ và tên: {HOTEN}; Chức vụ: {CHUCVU}; Tổ: {TO}; Môn giảng dạy: {MON}.
+Nhiệm vụ được phân công: Giảng dạy lớp ……; Chủ nhiệm lớp {LOP}; Kiêm nhiệm: ……
+#H: I. ĐĂNG KÝ CHỈ TIÊU
+1. Danh hiệu thi đua: ……………; 2. Xếp loại viên chức: ……………
+3. Chất lượng bộ môn: ……………; 4. Sáng kiến/đề tài: ……………
+#H: II. NỘI DUNG VÀ BIỆN PHÁP
+1. Về chuyên môn: …………………………………………………………
+2. Về công tác chủ nhiệm: …………………………………………………
+3. Tự học, tự bồi dưỡng: ……………………………………………………
+#H: III. KẾ HOẠCH CỤ THỂ
+#TB: Thời gian|Nội dung công việc|Kết quả cần đạt
+#TB: Tháng 9|……………………|……
+#TB: Tháng 10|……………………|……
+#R: {DIADANH}, {NGAY}
+#KY2: DUYỆT CỦA TỔ TRƯỞNG|NGƯỜI LẬP KẾ HOẠCH={HOTEN}
+
+@@ Kế hoạch công tác chủ nhiệm lớp | Kế hoạch | chu nhiem, gvcn, ke hoach chu nhiem
+#QH
+#T: KẾ HOẠCH CÔNG TÁC CHỦ NHIỆM
+#S: Lớp {LOP} - Năm học {NAMHOC}
+Giáo viên chủ nhiệm: {HOTEN}; Điện thoại: {SDT}.
+#H: I. ĐẶC ĐIỂM TÌNH HÌNH LỚP
+Sĩ số: …; Nam: …; Nữ: …; Dân tộc: …; Hộ nghèo, cận nghèo: …; Con thương binh, liệt sĩ: …
+Thuận lợi: ………………………; Khó khăn: ………………………
+#H: II. CHỈ TIÊU PHẤN ĐẤU
+Kết quả rèn luyện Tốt, Khá: …%; Kết quả học tập Tốt, Khá: …%; Không có học sinh bỏ học, vi phạm pháp luật; Lớp đạt danh hiệu: ……
+#H: III. BIỆN PHÁP THỰC HIỆN
+1. Giáo dục đạo đức, nề nếp: …………………………………………
+2. Nâng cao chất lượng học tập: ……………………………………
+3. Phối hợp với cha mẹ học sinh, Đoàn Thanh niên: ………………
+4. Hoạt động trải nghiệm, phong trào: …………………………
+#H: IV. KẾ HOẠCH TỪNG THÁNG
+#TB: Tháng|Chủ điểm|Nội dung hoạt động|Kết quả
+#TB: 9|……|……………………|
+#TB: 10|……|……………………|
+#R: {DIADANH}, {NGAY}
+#KY2: DUYỆT CỦA BAN GIÁM HIỆU|GIÁO VIÊN CHỦ NHIỆM={HOTEN}
+
+@@ Kế hoạch bồi dưỡng học sinh giỏi | Kế hoạch | hoc sinh gioi, hsg, doi tuyen, boi duong
+#HD: Số: …/KH-{TRUONG_VT}
+#T: KẾ HOẠCH
+#S: Bồi dưỡng học sinh giỏi môn {MON} năm học {NAMHOC}
+#H: I. MỤC ĐÍCH, YÊU CẦU
+Phát hiện, bồi dưỡng học sinh có năng khiếu môn {MON}; nâng cao chất lượng mũi nhọn của nhà trường; chuẩn bị đội tuyển tham dự kỳ thi chọn học sinh giỏi cấp ………
+#H: II. CHỈ TIÊU
+Số học sinh trong đội tuyển: …; số giải phấn đấu: … giải (… giải Nhất, … giải Nhì, …).
+#H: III. NỘI DUNG, THỜI GIAN BỒI DƯỠNG
+#TB: Thời gian|Chuyên đề bồi dưỡng|Số tiết|Giáo viên phụ trách
+#TB: Tháng …|……………………|…|{HOTEN}
+#TB: Tháng …|……………………|…|
+#H: IV. BIỆN PHÁP, ĐIỀU KIỆN THỰC HIỆN
+Tài liệu: ……; Kiểm tra, khảo sát định kỳ: ……; Chế độ cho giáo viên, học sinh: theo quy chế chi tiêu nội bộ.
+#H: V. TỔ CHỨC THỰC HIỆN
+……………………………………………………………………………………………
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Tổ {TO};- GV bồi dưỡng;- Lưu: VT.
+
+@@ Kế hoạch phụ đạo học sinh yếu | Kế hoạch | phu dao, hoc sinh yeu, kem, chua dat
+#HD: Số: …/KH-{TRUONG_VT}
+#T: KẾ HOẠCH
+#S: Phụ đạo học sinh có kết quả học tập chưa đạt năm học {NAMHOC}
+#H: I. MỤC ĐÍCH, YÊU CẦU
+Giúp học sinh củng cố kiến thức, kỹ năng cơ bản; giảm tỷ lệ học sinh có kết quả học tập chưa đạt; không để học sinh bỏ học.
+#H: II. ĐỐI TƯỢNG, THỜI GIAN
+Đối tượng: Học sinh có kết quả khảo sát chất lượng đầu năm chưa đạt môn ……; Thời gian: từ tháng … đến tháng …/{NAM}; … buổi/tuần.
+#H: III. NỘI DUNG VÀ PHÂN CÔNG
+#TB: Môn|Lớp|Số học sinh|Giáo viên phụ trách|Thời gian
+#TB: {MON}|……|…|……|……
+#TB: ……|……|…|……|……
+#H: IV. BIỆN PHÁP
+Phân loại học sinh; xây dựng nội dung phù hợp; phối hợp giáo viên chủ nhiệm, cha mẹ học sinh; đánh giá tiến bộ hằng tháng.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Các tổ chuyên môn;- GVCN, GVBM;- Lưu: VT.
+
+@@ Kế hoạch kiểm tra nội bộ | Kế hoạch | kiem tra noi bo, thanh tra, kiem tra chuyen mon
+#HD: Số: …/KH-{TRUONG_VT}
+#T: KẾ HOẠCH
+#S: Kiểm tra nội bộ năm học {NAMHOC}
+Căn cứ Thông tư số 39/2013/TT-BGDĐT ngày 04/12/2013 của Bộ GD&ĐT hướng dẫn về thanh tra nhân dân trong cơ sở giáo dục và các văn bản hướng dẫn công tác kiểm tra nội bộ trường học;
+#H: I. MỤC ĐÍCH, YÊU CẦU
+……………………………………………………………………………………………
+#H: II. NỘI DUNG KIỂM TRA
+1. Kiểm tra hoạt động sư phạm nhà giáo: … giáo viên (…% tổng số).
+2. Kiểm tra chuyên đề: hồ sơ chuyên môn, kế hoạch bài dạy, kiểm tra đánh giá, công tác chủ nhiệm.
+3. Kiểm tra công tác quản lý tài chính, tài sản, thư viện, thiết bị.
+#H: III. LỊCH KIỂM TRA
+#TB: Thời gian|Nội dung|Đối tượng|Người kiểm tra
+#TB: Tháng …|……………………|……|……
+#TB: Tháng …|……………………|……|……
+#H: IV. TỔ CHỨC THỰC HIỆN
+……………………………………………………………………………………………
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Phòng/Sở GD&ĐT (để b/c);- Ban kiểm tra nội bộ;- Lưu: VT.
+
+@@ Kế hoạch tổ chức hoạt động trải nghiệm | Kế hoạch | trai nghiem, ngoai khoa, hoat dong, dã ngoai
+#HD: Số: …/KH-{TRUONG_VT}
+#T: KẾ HOẠCH
+#S: Tổ chức hoạt động trải nghiệm “………………………………………”
+#H: I. MỤC ĐÍCH, YÊU CẦU
+Giúp học sinh vận dụng kiến thức vào thực tiễn, phát triển phẩm chất và năng lực; hoạt động đảm bảo an toàn, tiết kiệm, hiệu quả.
+#H: II. THỜI GIAN, ĐỊA ĐIỂM, THÀNH PHẦN
+Thời gian: ………………; Địa điểm: ………………; Thành phần: học sinh lớp …… và giáo viên ……
+#H: III. NỘI DUNG, CHƯƠNG TRÌNH
+#TB: Thời gian|Nội dung hoạt động|Người phụ trách
+#TB: …h…|Ổn định, khai mạc|……
+#TB: …h…|……………………|……
+#TB: …h…|Tổng kết, trao thưởng|……
+#H: IV. KINH PHÍ
+Dự kiến: ……… đồng; nguồn: ………………………
+#H: V. PHÂN CÔNG NHIỆM VỤ
+……………………………………………………………………………………………
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Các tổ, GVCN;- Đoàn Thanh niên;- Lưu: VT.
+
+@@ Kế hoạch hội thi giáo viên dạy giỏi cấp trường | Kế hoạch | hoi giang, giao vien day gioi, thi gvdg, thao giang
+#HD: Số: …/KH-{TRUONG_VT}
+#T: KẾ HOẠCH
+#S: Tổ chức Hội thi giáo viên dạy giỏi cấp trường năm học {NAMHOC}
+Căn cứ Thông tư số 22/2019/TT-BGDĐT ngày 20/12/2019 của Bộ GD&ĐT ban hành Quy định về Hội thi giáo viên dạy giỏi cơ sở giáo dục mầm non; giáo viên dạy giỏi, giáo viên chủ nhiệm lớp giỏi cơ sở giáo dục phổ thông;
+#H: I. MỤC ĐÍCH, YÊU CẦU
+……………………………………………………………………………………………
+#H: II. ĐỐI TƯỢNG, ĐIỀU KIỆN DỰ THI
+……………………………………………………………………………………………
+#H: III. NỘI DUNG, HÌNH THỨC THI
+1. Trình bày biện pháp góp phần nâng cao chất lượng dạy học, giáo dục; 2. Thực hành dạy học 02 tiết.
+#H: IV. THỜI GIAN, BAN GIÁM KHẢO
+Đăng ký trước ngày …/…/{NAM}; thi từ ngày …/…/{NAM} đến …/…/{NAM}.
+#H: V. KHEN THƯỞNG, TỔ CHỨC THỰC HIỆN
+……………………………………………………………………………………………
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Các tổ chuyên môn;- Giáo viên;- Lưu: VT.
+
+@@ Lịch công tác tuần | Kế hoạch | lich cong tac, lich tuan, ke hoach tuan
+#HD: Số: …/LCT-{TRUONG_VT}
+#T: LỊCH CÔNG TÁC TUẦN …
+#S: (Từ ngày …/…/{NAM} đến ngày …/…/{NAM})
+#TB: Thứ, ngày|Thời gian|Nội dung công việc|Thành phần|Chủ trì
+#TB: Thứ Hai …/…|Sáng|Chào cờ, sinh hoạt dưới cờ|Toàn trường|……
+#TB: Thứ Ba …/…|……|……………………|……|……
+#TB: Thứ Tư …/…|……|……………………|……|……
+#TB: Thứ Năm …/…|……|……………………|……|……
+#TB: Thứ Sáu …/…|……|……………………|……|……
+#TB: Thứ Bảy …/…|……|……………………|……|……
+Ghi chú: Lịch có thể thay đổi, đề nghị cán bộ, giáo viên, nhân viên theo dõi thông báo của nhà trường.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- CB, GV, NV;- Đăng website;- Lưu: VT.
+
+@@ Kế hoạch bài dạy (Phụ lục IV - CV 5512) | Giảng dạy & chuyên môn | ke hoach bai day, giao an, khbd, 5512, phu luc 4
+#C: Trường: {TRUONG}
+#C: Tổ: {TO}
+#C: Họ và tên giáo viên: {HOTEN}
+#T: TÊN BÀI DẠY: ………………………………………
+#C: Môn học/Hoạt động giáo dục: {MON}; Lớp: ……
+#C: Thời gian thực hiện: (… tiết)
+#H: I. MỤC TIÊU
+1. Về kiến thức: ……………………………………………………………………
+2. Về năng lực: ……………………………………………………………………
+3. Về phẩm chất: ……………………………………………………………………
+#H: II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU
+……………………………………………………………………………………………
+#H: III. TIẾN TRÌNH DẠY HỌC
+#B: 1. Hoạt động 1: Mở đầu (… phút)
+a) Mục tiêu: ……… b) Nội dung: ……… c) Sản phẩm: ……… d) Tổ chức thực hiện: ………
+#B: 2. Hoạt động 2: Hình thành kiến thức mới (… phút)
+a) Mục tiêu: ……… b) Nội dung: ……… c) Sản phẩm: ……… d) Tổ chức thực hiện: ………
+#B: 3. Hoạt động 3: Luyện tập (… phút)
+a) Mục tiêu: ……… b) Nội dung: ……… c) Sản phẩm: ……… d) Tổ chức thực hiện: ………
+#B: 4. Hoạt động 4: Vận dụng (… phút)
+a) Mục tiêu: ……… b) Nội dung: ……… c) Sản phẩm: ……… d) Tổ chức thực hiện: ………
+
+@@ Kế hoạch giáo dục của giáo viên (Phụ lục III - CV 5512) | Giảng dạy & chuyên môn | ke hoach giao duc giao vien, phu luc 3, 5512, phan phoi chuong trinh
+#C: TRƯỜNG: {TRUONG}
+#C: TỔ: {TO}
+#T: KẾ HOẠCH GIÁO DỤC CỦA GIÁO VIÊN
+#S: MÔN HỌC/HOẠT ĐỘNG GIÁO DỤC: {MON}, LỚP ……
+#C: (Năm học {NAMHOC})
+#H: I. KẾ HOẠCH DẠY HỌC
+1. Phân phối chương trình
+#TB: STT|Bài học (1)|Số tiết (2)|Thời điểm (3)|Thiết bị dạy học (4)|Địa điểm dạy học (5)
+#TB: 1|……………|…|Tuần …|……|Lớp học
+#TB: 2|……………|…|Tuần …|……|……
+2. Chuyên đề lựa chọn (đối với cấp trung học phổ thông)
+#TB: STT|Chuyên đề|Số tiết|Thời điểm|Thiết bị dạy học|Địa điểm dạy học
+#TB: 1|……………|…|……|……|……
+#H: II. NHIỆM VỤ KHÁC (NẾU CÓ)
+……………………………………………………………………………………………
+#R: {DIADANH}, {NGAY}
+#KY2: TỔ TRƯỞNG|GIÁO VIÊN={HOTEN}
+
+@@ Kế hoạch dạy học của tổ chuyên môn (Phụ lục I - CV 5512) | Giảng dạy & chuyên môn | ke hoach day hoc to, phu luc 1, 5512, thiet bi
+#C: TRƯỜNG: {TRUONG}
+#C: TỔ: {TO}
+#T: KẾ HOẠCH DẠY HỌC CỦA TỔ CHUYÊN MÔN
+#S: MÔN HỌC: {MON}, KHỐI LỚP …… (Năm học {NAMHOC})
+#H: I. ĐẶC ĐIỂM TÌNH HÌNH
+1. Số lớp: …; Số học sinh: …; Số học sinh học chuyên đề lựa chọn (nếu có): …
+2. Tình hình đội ngũ: Số giáo viên: …; Trình độ đào tạo: Cao đẳng: … Đại học: … Trên đại học: …; Mức đạt chuẩn nghề nghiệp: Tốt: … Khá: … Đạt: …
+3. Thiết bị dạy học:
+#TB: STT|Thiết bị dạy học|Số lượng|Các bài thí nghiệm/thực hành|Ghi chú
+#TB: 1|……………|…|……………|
+4. Phòng học bộ môn/phòng thí nghiệm/phòng đa năng/sân chơi, bãi tập:
+#TB: STT|Tên phòng|Số lượng|Phạm vi và nội dung sử dụng|Ghi chú
+#TB: 1|……………|…|……………|
+#H: II. KẾ HOẠCH DẠY HỌC
+#TB: STT|Bài học|Số tiết|Yêu cầu cần đạt
+#TB: 1|……………|…|……………
+#H: III. CÁC NỘI DUNG KHÁC (NẾU CÓ)
+……………………………………………………………………………………………
+#R: {DIADANH}, {NGAY}
+#KY2: HIỆU TRƯỞNG|TỔ TRƯỞNG={HOTEN}
+
+@@ Phiếu dự giờ | Giảng dạy & chuyên môn | du gio, phieu du gio, thao giang
+#C: {TRUONG}
+#T: PHIẾU DỰ GIỜ
+Họ tên người dạy: ……………………………… Môn: ……… Lớp: ……
+Tên bài dạy: ………………………………………………… Tiết theo KHDH: ……
+Họ tên người dự: {HOTEN}; Chức vụ: {CHUCVU}.
+Thời gian: Tiết …, ngày …/…/{NAM}.
+#H: I. DIỄN BIẾN TIẾT DẠY
+#TB: Thời gian|Hoạt động của giáo viên và học sinh|Nhận xét
+#TB: |Hoạt động 1: Mở đầu|
+#TB: |Hoạt động 2: Hình thành kiến thức mới|
+#TB: |Hoạt động 3: Luyện tập|
+#TB: |Hoạt động 4: Vận dụng|
+#H: II. NHẬN XÉT CHUNG
+Ưu điểm: ……………………………………………………………………………
+Hạn chế, đề xuất: ……………………………………………………………………
+#KY2: NGƯỜI DẠY|NGƯỜI DỰ={HOTEN}
+
+@@ Phiếu đánh giá tiết dạy (theo CV 5512) | Giảng dạy & chuyên môn | danh gia tiet day, phan tich bai hoc, 5512, phu luc 4
+#C: {TRUONG}
+#T: PHIẾU PHÂN TÍCH, ĐÁNH GIÁ BÀI HỌC
+Người dạy: ………………… Môn: ……… Lớp: …… Bài: …………………………
+Người đánh giá: {HOTEN}; Ngày: …/…/{NAM}.
+#TB: Nội dung|Tiêu chí|Nhận xét
+#TB: 1. Kế hoạch và tài liệu dạy học|Mức độ phù hợp của chuỗi hoạt động học với mục tiêu, nội dung và phương pháp dạy học|
+#TB: |Mức độ rõ ràng của mục tiêu, nội dung, kỹ thuật tổ chức và sản phẩm cần đạt của mỗi nhiệm vụ học tập|
+#TB: |Mức độ phù hợp của thiết bị dạy học và học liệu|
+#TB: |Mức độ hợp lý của phương án kiểm tra, đánh giá|
+#TB: 2. Tổ chức hoạt động học cho học sinh|Mức độ sinh động, hấp dẫn học sinh của phương pháp và hình thức chuyển giao nhiệm vụ học tập|
+#TB: |Khả năng theo dõi, quan sát, phát hiện kịp thời những khó khăn của học sinh|
+#TB: |Mức độ phù hợp, hiệu quả của các biện pháp hỗ trợ và khuyến khích học sinh hợp tác, giúp đỡ nhau|
+#TB: |Mức độ hiệu quả hoạt động của giáo viên trong việc tổng hợp, phân tích, đánh giá kết quả hoạt động và quá trình thảo luận của học sinh|
+#TB: 3. Hoạt động của học sinh|Khả năng tiếp nhận và sẵn sàng thực hiện nhiệm vụ học tập của tất cả học sinh trong lớp|
+#TB: |Mức độ tích cực, chủ động, sáng tạo, hợp tác của học sinh|
+#TB: |Mức độ tham gia tích cực của học sinh trong trình bày, trao đổi, thảo luận|
+#TB: |Mức độ đúng đắn, chính xác, phù hợp của các kết quả thực hiện nhiệm vụ học tập|
+Đề xuất: ……………………………………………………………………………
+#KY: NGƯỜI ĐÁNH GIÁ={HOTEN}
+
+@@ Biên bản sinh hoạt chuyên môn theo nghiên cứu bài học | Giảng dạy & chuyên môn | nghien cuu bai hoc, sinh hoat chuyen mon, nclh, bien ban
+#HD2: TỔ {TO}|
+#T: BIÊN BẢN
+#S: Sinh hoạt chuyên môn theo nghiên cứu bài học
+Thời gian: … giờ … ngày …/…/{NAM}; Địa điểm: ……………………
+Thành phần: Tổ {TO}, có mặt …/… đồng chí; vắng: ……
+Chủ trì: ………………………; Thư ký: ………………………
+Bài học nghiên cứu: ……………………………… Lớp: …… Người dạy minh họa: ………………
+#H: I. NỘI DUNG
+1. Người dạy chia sẻ mục tiêu, ý tưởng thiết kế bài học: ……………………………
+2. Người dự giờ chia sẻ (tập trung vào hoạt động học của học sinh):
+- Học sinh học như thế nào? Khó khăn, nguyên nhân: …………………………
+- Những học sinh/nhóm học sinh cần quan tâm: ……………………………
+3. Thống nhất bài học kinh nghiệm, biện pháp điều chỉnh: ……………………
+#H: II. KẾT LUẬN
+……………………………………………………………………………………………
+Buổi sinh hoạt kết thúc lúc … giờ … cùng ngày./.
+#KY2: THƯ KÝ|CHỦ TRÌ
+
+@@ Báo cáo chuyên đề chuyên môn | Giảng dạy & chuyên môn | chuyen de, bao cao chuyen de, sinh hoat chuyen de
+#HD2: TỔ {TO}|
+#T: CHUYÊN ĐỀ
+#S: “……………………………………………………”
+Người thực hiện: {HOTEN}; Môn: {MON}; Thời gian: …/…/{NAM}.
+#H: I. LÝ DO CHỌN CHUYÊN ĐỀ
+……………………………………………………………………………………………
+#H: II. NỘI DUNG CHUYÊN ĐỀ
+1. Cơ sở lý luận: ………………………………………………………………
+2. Thực trạng: ……………………………………………………………………
+3. Giải pháp, cách thức thực hiện: ……………………………………………
+4. Minh họa (tiết dạy/hoạt động): ……………………………………………
+#H: III. KẾT QUẢ ĐẠT ĐƯỢC
+……………………………………………………………………………………………
+#H: IV. KẾT LUẬN, KIẾN NGHỊ
+……………………………………………………………………………………………
+#KY: NGƯỜI THỰC HIỆN={HOTEN}
+
+@@ Báo cáo mô tả sáng kiến | Giảng dạy & chuyên môn | sang kien, sang kien kinh nghiem, skkn, de tai
+#QH
+#T: BÁO CÁO MÔ TẢ SÁNG KIẾN
+#S: “……………………………………………………………”
+#H: 1. Thông tin chung
+Tác giả: {HOTEN}; Chức vụ: {CHUCVU}; Đơn vị: {TRUONG}.
+Lĩnh vực áp dụng: ……………; Thời gian áp dụng lần đầu: …/…/{NAM}.
+#H: 2. Mô tả bản chất của sáng kiến
+2.1. Tình trạng giải pháp đã biết (thực trạng trước khi có sáng kiến): ……………
+2.2. Nội dung giải pháp đề nghị công nhận là sáng kiến: ………………………
+- Mục đích của giải pháp: ……………………………………………………
+- Những điểm khác biệt, tính mới của giải pháp: ……………………………
+- Các bước thực hiện giải pháp: ……………………………………………
+#H: 3. Khả năng áp dụng và nhân rộng
+……………………………………………………………………………………………
+#H: 4. Hiệu quả, lợi ích thu được
+……………………………………………………………………………………………
+Tôi xin cam đoan mọi thông tin nêu trong báo cáo là trung thực, đúng sự thật và hoàn toàn chịu trách nhiệm trước pháp luật.
+#R: {DIADANH}, {NGAY}
+#KY: TÁC GIẢ={HOTEN}
+
+@@ Đơn đề nghị công nhận sáng kiến | Giảng dạy & chuyên môn | cong nhan sang kien, don sang kien, skkn
+#QH
+#T: ĐƠN ĐỀ NGHỊ CÔNG NHẬN SÁNG KIẾN
+#K: Kính gửi: Hội đồng sáng kiến ……………………………
+Tôi ghi tên dưới đây:
+#TB: Số TT|Họ và tên|Ngày sinh|Nơi công tác|Chức danh|Trình độ chuyên môn|Tỷ lệ (%) đóng góp
+#TB: 1|{HOTEN}|…/…/……|{TRUONG}|{CHUCVU}|……|100%
+Là tác giả đề nghị xét công nhận sáng kiến: “……………………………………………”
+Lĩnh vực áp dụng sáng kiến: ……………………; Ngày sáng kiến được áp dụng lần đầu: …/…/{NAM}.
+Mô tả bản chất của sáng kiến: (theo Báo cáo mô tả sáng kiến kèm theo).
+Những thông tin cần được bảo mật (nếu có): ……………………
+Các điều kiện cần thiết để áp dụng sáng kiến: ……………………………
+Tôi xin cam đoan mọi thông tin nêu trong đơn là trung thực, đúng sự thật và hoàn toàn chịu trách nhiệm trước pháp luật.
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI NỘP ĐƠN={HOTEN}
+
+@@ Phiếu học tập | Giảng dạy & chuyên môn | phieu hoc tap, bai tap nhom, hoat dong nhom
+#C: {TRUONG} - Môn {MON}
+#T: PHIẾU HỌC TẬP SỐ …
+#S: Bài: ……………………………………………
+Nhóm: …… Lớp: …… Thành viên: ……………………………………………………
+Nhiệm vụ: ……………………………………………………………………………
+Thời gian thực hiện: … phút.
+#TB: Câu hỏi/Yêu cầu|Câu trả lời của nhóm
+#TB: 1. ……………………|
+#TB: 2. ……………………|
+#TB: 3. ……………………|
+Tự đánh giá của nhóm: ……………………………………………………………
+
+@@ Biên bản họp tổ chuyên môn | Biên bản | bien ban hop to, sinh hoat to, to chuyen mon
+#HD2: TỔ {TO}|
+#T: BIÊN BẢN
+#S: Họp tổ chuyên môn tháng …/{NAM}
+Thời gian: … giờ … phút, ngày …/…/{NAM}.
+Địa điểm: ……………………………………
+Thành phần: Tổ {TO}; có mặt: …/… đồng chí; vắng: … (lý do: ……………)
+Chủ trì: ……………………… - Tổ trưởng; Thư ký: ………………………
+#H: I. NỘI DUNG
+1. Đánh giá công tác tháng qua: ……………………………………………………
+2. Triển khai nhiệm vụ tháng tới: ……………………………………………………
+3. Ý kiến thảo luận: ……………………………………………………………………
+#H: II. KẾT LUẬN
+……………………………………………………………………………………………
+Cuộc họp kết thúc lúc … giờ … phút cùng ngày. Biên bản đã được thông qua trước toàn tổ và các thành viên nhất trí./.
+#KY2: THƯ KÝ|CHỦ TRÌ
+
+@@ Biên bản họp hội đồng sư phạm | Biên bản | hoi dong su pham, hop hoi dong, hop co quan
+#HD: Số: …/BB-{TRUONG_VT}
+#T: BIÊN BẢN
+#S: Họp Hội đồng sư phạm tháng …/{NAM}
+Thời gian: … giờ … phút, ngày …/…/{NAM}. Địa điểm: Phòng họp {TRUONG}.
+Thành phần: Toàn thể cán bộ, giáo viên, nhân viên; có mặt …/…; vắng … (có lý do: …; không lý do: …).
+Chủ trì: {HIEUTRUONG} - Hiệu trưởng; Thư ký: ………………………
+#H: I. NỘI DUNG
+1. Đánh giá kết quả thực hiện nhiệm vụ tháng …: ………………………………
+2. Kế hoạch tháng …: …………………………………………………………………
+3. Ý kiến của các thành viên: …………………………………………………………
+#H: II. KẾT LUẬN CỦA CHỦ TRÌ
+……………………………………………………………………………………………
+Cuộc họp kết thúc lúc … giờ … phút cùng ngày; biên bản đã được thông qua trước Hội đồng./.
+#KY2: THƯ KÝ|CHỦ TRÌ
+
+@@ Biên bản họp cha mẹ học sinh | Biên bản | hop phu huynh, cha me hoc sinh, hop lop
+#HD2: LỚP {LOP}|
+#T: BIÊN BẢN
+#S: Họp cha mẹ học sinh lớp {LOP} - Năm học {NAMHOC}
+Thời gian: … giờ … ngày …/…/{NAM}; Địa điểm: Phòng học lớp {LOP}.
+Thành phần: Giáo viên chủ nhiệm {HOTEN}; cha mẹ học sinh có mặt …/…
+Chủ trì: {HOTEN}; Thư ký: ………………………
+#H: I. NỘI DUNG
+1. Giáo viên chủ nhiệm thông báo tình hình học tập, rèn luyện của học sinh: ……
+2. Phổ biến kế hoạch năm học, nội quy, các khoản thu theo quy định: ……………
+3. Bầu Ban đại diện cha mẹ học sinh lớp: Trưởng ban: ………; Phó ban: ………; Ủy viên: ………
+4. Ý kiến của cha mẹ học sinh: ……………………………………………………
+#H: II. KẾT LUẬN
+……………………………………………………………………………………………
+Cuộc họp kết thúc lúc … giờ … cùng ngày./.
+#KY2: ĐẠI DIỆN CHA MẸ HỌC SINH|GIÁO VIÊN CHỦ NHIỆM={HOTEN}
+
+@@ Biên bản sinh hoạt lớp | Biên bản | sinh hoat lop, hop lop, tiet sinh hoat
+#HD2: LỚP {LOP}|
+#T: BIÊN BẢN SINH HOẠT LỚP
+#S: Tuần …, từ ngày …/… đến ngày …/…/{NAM}
+Thời gian: Tiết …, ngày …/…/{NAM}. Sĩ số: …/…; vắng: ……
+Chủ trì: ……………… (Lớp trưởng); Thư ký: ………………; GVCN: {HOTEN}.
+#H: 1. Nhận xét tuần qua
+Nề nếp, chuyên cần: ……………………; Học tập: ……………………
+Cá nhân tiêu biểu: ……………………; Vi phạm: ……………………
+#H: 2. Phương hướng tuần tới
+……………………………………………………………………………………………
+#H: 3. Ý kiến giáo viên chủ nhiệm
+……………………………………………………………………………………………
+#KY2: THƯ KÝ|LỚP TRƯỞNG
+
+@@ Biên bản kiểm tra | Biên bản | bien ban kiem tra, kiem tra ho so, kiem tra noi bo
+#HD: Số: …/BB-KT
+#T: BIÊN BẢN KIỂM TRA
+#S: V/v ……………………………………………
+Thực hiện Quyết định/Kế hoạch số …/…-{TRUONG_VT} ngày …/…/{NAM} của Hiệu trưởng {TRUONG}.
+Hôm nay, vào lúc … giờ … ngày …/…/{NAM}, tại ……………………, chúng tôi gồm:
+#H: I. THÀNH PHẦN
+1. Đoàn kiểm tra: Ông/Bà ……………… - Trưởng đoàn; ……………… - Thành viên.
+2. Đối tượng được kiểm tra: Ông/Bà ……………………; Chức vụ: ……………………
+#H: II. NỘI DUNG KIỂM TRA
+……………………………………………………………………………………………
+#H: III. KẾT QUẢ KIỂM TRA
+Ưu điểm: …………………………………………; Tồn tại, hạn chế: ……………………………
+#H: IV. KIẾN NGHỊ
+……………………………………………………………………………………………
+Biên bản kết thúc lúc … giờ … cùng ngày, được lập thành 02 bản có giá trị như nhau; đã đọc lại cho các bên cùng nghe và thống nhất ký tên./.
+#KY2: ĐỐI TƯỢNG ĐƯỢC KIỂM TRA|TRƯỞNG ĐOÀN KIỂM TRA
+
+@@ Biên bản bàn giao | Biên bản | ban giao, ban giao tai san, ban giao ho so, ban giao cong viec
+#HD: Số: …/BB-BG
+#T: BIÊN BẢN BÀN GIAO
+#S: V/v bàn giao ……………………………………
+Hôm nay, ngày …/…/{NAM}, tại {TRUONG}, chúng tôi gồm:
+#B: Bên giao (Bên A):
+Ông/Bà: ……………………………… Chức vụ: ………………………
+#B: Bên nhận (Bên B):
+Ông/Bà: ……………………………… Chức vụ: ………………………
+#B: Người chứng kiến:
+Ông/Bà: ……………………………… Chức vụ: ………………………
+Hai bên cùng tiến hành bàn giao các nội dung sau:
+#TB: STT|Tên tài sản/hồ sơ/công việc|Đơn vị tính|Số lượng|Tình trạng|Ghi chú
+#TB: 1|……………………|……|…|……|
+#TB: 2|……………………|……|…|……|
+Kể từ ngày ký biên bản, Bên B chịu trách nhiệm quản lý các nội dung đã nhận. Biên bản lập thành 03 bản, mỗi bên giữ 01 bản, 01 bản lưu văn thư./.
+#KY3: BÊN GIAO|NGƯỜI CHỨNG KIẾN|BÊN NHẬN
+
+@@ Biên bản xử lý vi phạm của học sinh | Biên bản | vi pham, ky luat hoc sinh, xu ly hoc sinh
+#HD: Số: …/BB-{TRUONG_VT}
+#T: BIÊN BẢN
+#S: V/v học sinh vi phạm nội quy
+Vào lúc … giờ … ngày …/…/{NAM}, tại {TRUONG}, chúng tôi gồm:
+1. Ông/Bà ………………… - Đại diện Ban giám hiệu; 2. Ông/Bà {HOTEN} - GVCN lớp {LOP};
+3. Ông/Bà ………………… - Đại diện Đoàn trường; 4. Ông/Bà ………………… - Cha/mẹ học sinh.
+Tiến hành lập biên bản đối với học sinh: ……………………………… Lớp: {LOP}.
+#H: I. NỘI DUNG VI PHẠM
+……………………………………………………………………………………………
+#H: II. Ý KIẾN CỦA HỌC SINH VI PHẠM
+……………………………………………………………………………………………
+#H: III. Ý KIẾN CỦA CHA MẸ HỌC SINH
+……………………………………………………………………………………………
+#H: IV. HÌNH THỨC XỬ LÝ, BIỆN PHÁP GIÁO DỤC (theo quy định hiện hành của Bộ GD&ĐT về khen thưởng, kỷ luật học sinh)
+……………………………………………………………………………………………
+Biên bản kết thúc lúc … giờ … cùng ngày, đã đọc lại cho mọi người cùng nghe và thống nhất ký tên./.
+#KY3: HỌC SINH|CHA MẸ HỌC SINH|ĐẠI DIỆN NHÀ TRƯỜNG
+
+@@ Biên bản vi phạm quy chế thi | Biên bản | coi thi, quy che thi, vi pham thi, kiem tra
+#HD: Số: …/BB-HĐT
+#T: BIÊN BẢN
+#S: Xử lý thí sinh vi phạm quy chế thi
+Kỳ thi/kiểm tra: ……………………………… Môn: ……… Phòng thi số: ……
+Vào lúc … giờ … phút, ngày …/…/{NAM}, tại phòng thi số …, chúng tôi gồm:
+Cán bộ coi thi 1: ……………………………; Cán bộ coi thi 2: ……………………………
+Lập biên bản thí sinh: ………………………… Số báo danh: ……… Lớp: ……
+Nội dung vi phạm: ……………………………………………………………………
+Tang vật (nếu có): ……………………………………………………………………
+Hình thức xử lý: ☐ Khiển trách ☐ Cảnh cáo ☐ Đình chỉ thi
+Biên bản lập lúc … giờ … phút cùng ngày./.
+#KY3: THÍ SINH VI PHẠM|CÁN BỘ COI THI 1|CÁN BỘ COI THI 2
+
+@@ Biên bản kiểm phiếu | Biên bản | kiem phieu, bau cu, bo phieu, tin nhiem
+#HD: Số: …/BB-KP
+#T: BIÊN BẢN KIỂM PHIẾU
+#S: ……………………………………………………
+Hôm nay, lúc … giờ … ngày …/…/{NAM}, tại {TRUONG}, Ban kiểm phiếu gồm:
+1. Ông/Bà ……………………… - Trưởng ban; 2. Ông/Bà ……………………… - Thành viên; 3. Ông/Bà ……………………… - Thành viên.
+Đã tiến hành kiểm phiếu với kết quả như sau:
+Tổng số đại biểu được triệu tập: …; Số đại biểu có mặt: …; Số phiếu phát ra: …; Số phiếu thu vào: …; Số phiếu hợp lệ: …; Số phiếu không hợp lệ: …
+#TB: STT|Họ và tên|Số phiếu đồng ý|Tỷ lệ %|Số phiếu không đồng ý|Tỷ lệ %
+#TB: 1|……………………|…|…|…|…
+#TB: 2|……………………|…|…|…|…
+Biên bản kiểm phiếu kết thúc lúc … giờ … cùng ngày./.
+#KY3: THÀNH VIÊN|THÀNH VIÊN|TRƯỞNG BAN KIỂM PHIẾU
+
+@@ Biên bản làm việc (mẫu chung) | Biên bản | bien ban lam viec, bien ban chung, hop
+#HD: Số: …/BB-{TRUONG_VT}
+#T: BIÊN BẢN
+#S: ……………………………………………………
+Thời gian bắt đầu: … giờ … ngày …/…/{NAM}.
+Địa điểm: ……………………………………………
+Thành phần tham dự: ………………………………………………………………
+Chủ trì: ………………………; Thư ký (người ghi biên bản): ………………………
+#H: NỘI DUNG
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+#H: KẾT LUẬN
+……………………………………………………………………………………………
+Cuộc họp kết thúc vào … giờ … cùng ngày, nội dung đã được các thành viên dự họp thông qua và cùng ký vào biên bản./.
+#KY2: THƯ KÝ|CHỦ TRÌ
+
+@@ Báo cáo tổng kết năm học | Báo cáo | tong ket nam hoc, bao cao cuoi nam
+#HD: Số: …/BC-{TRUONG_VT}
+#T: BÁO CÁO
+#S: Tổng kết năm học {NAMHOC} và phương hướng, nhiệm vụ năm học tiếp theo
+#H: PHẦN I. KẾT QUẢ THỰC HIỆN NHIỆM VỤ NĂM HỌC {NAMHOC}
+#B: I. Đặc điểm tình hình
+Số lớp: …; số học sinh: …; cán bộ, giáo viên, nhân viên: … (đảng viên: …).
+#B: II. Kết quả thực hiện các nhiệm vụ
+1. Công tác giáo dục đạo đức, kỹ năng sống: ……………………………………
+2. Thực hiện chương trình, nâng cao chất lượng dạy học: ……………………
+3. Kết quả học tập và rèn luyện của học sinh:
+#TB: Khối|Sĩ số|Rèn luyện Tốt|Rèn luyện Khá|Học tập Tốt|Học tập Khá|Học tập Đạt|Chưa đạt
+#TB: ……|…|…|…|…|…|…|…
+#TB: Toàn trường|…|…|…|…|…|…|…
+4. Công tác bồi dưỡng đội ngũ, thi đua khen thưởng: ………………………………
+5. Cơ sở vật chất, chuyển đổi số: …………………………………………………
+#B: III. Đánh giá chung
+Ưu điểm: …………………………; Hạn chế, nguyên nhân: …………………………
+#H: PHẦN II. PHƯƠNG HƯỚNG, NHIỆM VỤ NĂM HỌC TIẾP THEO
+……………………………………………………………………………………………
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Sở/Phòng GD&ĐT (để b/c);- Lưu: VT.
+
+@@ Báo cáo sơ kết học kỳ I | Báo cáo | so ket hoc ky, hoc ky 1, giua nam
+#HD: Số: …/BC-{TRUONG_VT}
+#T: BÁO CÁO
+#S: Sơ kết học kỳ I năm học {NAMHOC}
+#H: I. KẾT QUẢ THỰC HIỆN NHIỆM VỤ HỌC KỲ I
+1. Công tác tư tưởng chính trị, giáo dục đạo đức: ……………………………
+2. Hoạt động dạy và học: ……………………………………………………………
+3. Kết quả xếp loại học sinh học kỳ I: ………………………………………………
+4. Các phong trào, hoạt động: ………………………………………………………
+#H: II. ĐÁNH GIÁ CHUNG
+Ưu điểm: ………………………………; Tồn tại, hạn chế: …………………………
+#H: III. NHIỆM VỤ TRỌNG TÂM HỌC KỲ II
+……………………………………………………………………………………………
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Phòng/Sở GD&ĐT;- Lưu: VT.
+
+@@ Báo cáo công tác chủ nhiệm | Báo cáo | bao cao chu nhiem, gvcn, tong ket lop
+#QH
+#T: BÁO CÁO CÔNG TÁC CHỦ NHIỆM
+#S: Lớp {LOP} - Học kỳ …/Năm học {NAMHOC}
+#K: Kính gửi: Ban giám hiệu {TRUONG}
+Giáo viên chủ nhiệm: {HOTEN}.
+#H: I. TÌNH HÌNH CHUNG CỦA LỚP
+Sĩ số đầu năm: …; hiện tại: …; tăng/giảm: … (lý do: ……)
+#H: II. KẾT QUẢ ĐẠT ĐƯỢC
+1. Rèn luyện: Tốt …; Khá …; Đạt …; Chưa đạt …
+2. Học tập: Tốt …; Khá …; Đạt …; Chưa đạt …
+3. Thành tích phong trào, cá nhân tiêu biểu: …………………………………
+4. Học sinh vi phạm, cá biệt và biện pháp giáo dục: …………………………
+#H: III. ĐÁNH GIÁ, ĐỀ XUẤT
+……………………………………………………………………………………………
+#R: {DIADANH}, {NGAY}
+#KYD: GIÁO VIÊN CHỦ NHIỆM={HOTEN}
+
+@@ Báo cáo thành tích cá nhân | Báo cáo | thanh tich, de nghi khen thuong, chien si thi dua, lao dong tien tien
+#QH
+#T: BÁO CÁO THÀNH TÍCH
+#S: Đề nghị tặng ……………………………… năm học {NAMHOC}
+#H: I. SƠ LƯỢC LÝ LỊCH
+Họ và tên: {HOTEN}; Ngày sinh: …/…/……; Giới tính: ……
+Đơn vị công tác: {TRUONG}; Chức vụ: {CHUCVU}; Trình độ chuyên môn: ……………
+#H: II. THÀNH TÍCH ĐẠT ĐƯỢC
+1. Quyền hạn, nhiệm vụ được giao: ……………………………………………………
+2. Thành tích đạt được: (kết quả giảng dạy, công tác chủ nhiệm, học sinh giỏi, sáng kiến, …) ………………
+3. Các giải pháp công tác, sáng kiến đã được công nhận: ……………………
+4. Việc thực hiện chủ trương, chính sách của Đảng, pháp luật của Nhà nước: ……
+#H: III. CÁC HÌNH THỨC KHEN THƯỞNG ĐÃ ĐƯỢC GHI NHẬN
+#TB: Năm học|Danh hiệu thi đua/Hình thức khen thưởng|Số, ngày tháng năm của quyết định; cơ quan ban hành
+#TB: ……|……………………|……………………
+#KY2: XÁC NHẬN CỦA THỦ TRƯỞNG ĐƠN VỊ|NGƯỜI BÁO CÁO THÀNH TÍCH={HOTEN}
+
+@@ Bản tự kiểm điểm, đánh giá viên chức cuối năm | Báo cáo | kiem diem, tu danh gia, danh gia vien chuc, xep loai cuoi nam
+#QH
+#T: BẢN KIỂM ĐIỂM ĐÁNH GIÁ, XẾP LOẠI CHẤT LƯỢNG VIÊN CHỨC
+#S: Năm {NAM}
+Họ và tên: {HOTEN}; Chức danh nghề nghiệp: ……………………
+Đơn vị công tác: {TRUONG}; Tổ: {TO}.
+#H: I. ƯU ĐIỂM, KẾT QUẢ ĐẠT ĐƯỢC
+1. Chính trị tư tưởng: ………………………………………………………………
+2. Đạo đức, lối sống: …………………………………………………………………
+3. Tác phong, lề lối làm việc: ………………………………………………………
+4. Ý thức tổ chức kỷ luật: ……………………………………………………………
+5. Kết quả thực hiện chức trách, nhiệm vụ được giao: …………………………
+6. Thái độ phục vụ nhân dân, doanh nghiệp (nếu có): …………………………
+#H: II. KHUYẾT ĐIỂM, HẠN CHẾ VÀ NGUYÊN NHÂN
+……………………………………………………………………………………………
+#H: III. TỰ NHẬN XÉT, XẾP LOẠI CHẤT LƯỢNG
+Xếp loại chất lượng: ☐ Hoàn thành xuất sắc nhiệm vụ ☐ Hoàn thành tốt nhiệm vụ ☐ Hoàn thành nhiệm vụ ☐ Không hoàn thành nhiệm vụ
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI TỰ KIỂM ĐIỂM={HOTEN}
+
+@@ Báo cáo kết quả kiểm tra | Báo cáo | ket qua kiem tra, kiem tra noi bo, bao cao kiem tra
+#HD: Số: …/BC-{TRUONG_VT}
+#T: BÁO CÁO
+#S: Kết quả kiểm tra ……………………………………
+Thực hiện Kế hoạch số …/KH-{TRUONG_VT} ngày …/…/{NAM} về ……………………………
+#H: I. TỔ CHỨC KIỂM TRA
+Thời gian: ………………; Thành phần đoàn: ………………; Đối tượng: ………………
+#H: II. KẾT QUẢ KIỂM TRA
+1. Ưu điểm: ……………………………………………………………………………
+2. Hạn chế, tồn tại: …………………………………………………………………
+3. Xếp loại (nếu có): …………………………………………………………………
+#H: III. KIẾN NGHỊ
+……………………………………………………………………………………………
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Đối tượng kiểm tra;- Lưu: VT, hồ sơ KTNB.
+
+@@ Báo cáo sự việc | Báo cáo | bao cao su viec, su co, tai nan, vu viec
+#HD: Số: …/BC-{TRUONG_VT}
+#T: BÁO CÁO
+#S: V/v ……………………………………………
+#K: Kính gửi: ……………………………………………
+#H: 1. Diễn biến sự việc
+Vào lúc … giờ … ngày …/…/{NAM}, tại ……………………………, đã xảy ra sự việc: ………………
+#H: 2. Nguyên nhân
+……………………………………………………………………………………………
+#H: 3. Hậu quả, thiệt hại
+……………………………………………………………………………………………
+#H: 4. Các biện pháp đã xử lý
+……………………………………………………………………………………………
+#H: 5. Đề xuất, kiến nghị
+……………………………………………………………………………………………
+{TRUONG} kính báo cáo./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như trên;- Lưu: VT.
+
+@@ Báo cáo hoạt động tổ chuyên môn | Báo cáo | bao cao to, tong ket to, hoat dong to
+#HD2: TỔ {TO}|Số: …/BC-TCM
+#T: BÁO CÁO
+#S: Tổng kết hoạt động Tổ {TO} năm học {NAMHOC}
+#H: I. TÌNH HÌNH CHUNG
+Số thành viên: …; Thuận lợi: ………………; Khó khăn: ………………
+#H: II. KẾT QUẢ THỰC HIỆN NHIỆM VỤ
+1. Thực hiện chương trình, kế hoạch dạy học: ………………………………………
+2. Sinh hoạt chuyên môn, dự giờ, thao giảng, chuyên đề: ………………………
+3. Chất lượng bộ môn:
+#TB: Môn|Lớp|Tốt|Khá|Đạt|Chưa đạt
+#TB: {MON}|……|…|…|…|…
+4. Học sinh giỏi, giáo viên giỏi, sáng kiến: ……………………………………
+#H: III. ĐÁNH GIÁ CHUNG, ĐỀ XUẤT
+……………………………………………………………………………………………
+#R: {DIADANH}, {NGAY}
+#KYD: TỔ TRƯỞNG={HOTEN}
+
+@@ Báo cáo kết quả bồi dưỡng thường xuyên | Báo cáo | boi duong thuong xuyen, bdtx, tu boi duong
+#QH
+#T: BÁO CÁO KẾT QUẢ BỒI DƯỠNG THƯỜNG XUYÊN
+#S: Năm học {NAMHOC}
+Họ và tên: {HOTEN}; Tổ: {TO}; Môn: {MON}; Đơn vị: {TRUONG}.
+#H: I. NỘI DUNG ĐÃ BỒI DƯỠNG
+#TB: STT|Mô đun/Nội dung bồi dưỡng|Số tiết|Hình thức|Kết quả tự đánh giá
+#TB: 1|……………………|…|……|……
+#TB: 2|……………………|…|……|……
+#H: II. VẬN DỤNG VÀO THỰC TẾ GIẢNG DẠY
+……………………………………………………………………………………………
+#H: III. TỰ ĐÁNH GIÁ, ĐỀ XUẤT
+……………………………………………………………………………………………
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA TỔ TRƯỞNG|NGƯỜI BÁO CÁO={HOTEN}
+
+@@ Báo cáo số liệu đầu năm học | Báo cáo | so lieu dau nam, thong ke, si so, quy mo
+#HD: Số: …/BC-{TRUONG_VT}
+#T: BÁO CÁO
+#S: Số liệu đầu năm học {NAMHOC}
+#H: I. HỌC SINH
+#TB: Khối|Số lớp|Số học sinh|Nữ|Dân tộc|Khuyết tật|Hộ nghèo|Ghi chú
+#TB: ……|…|…|…|…|…|…|
+#TB: ……|…|…|…|…|…|…|
+#TB: Tổng|…|…|…|…|…|…|
+#H: II. CÁN BỘ, GIÁO VIÊN, NHÂN VIÊN
+#TB: Đối tượng|Tổng số|Nữ|Đảng viên|Trên chuẩn|Đạt chuẩn|Ghi chú
+#TB: Cán bộ quản lý|…|…|…|…|…|
+#TB: Giáo viên|…|…|…|…|…|
+#TB: Nhân viên|…|…|…|…|…|
+#H: III. CƠ SỞ VẬT CHẤT
+Phòng học: …; phòng bộ môn: …; thư viện: …; thiết bị: ………………
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Phòng/Sở GD&ĐT;- Lưu: VT.
+
+@@ Quyết định bổ nhiệm tổ trưởng chuyên môn | Quyết định | bo nhiem, to truong, to pho, quyet dinh to chuyen mon
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc bổ nhiệm tổ trưởng, tổ phó chuyên môn năm học {NAMHOC}
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ Thông tư số 32/2020/TT-BGDĐT ngày 15/9/2020 của Bộ GD&ĐT ban hành Điều lệ trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học;
+Căn cứ Quyết định số …/QĐ-… ngày …/…/…… của ……………… về việc bổ nhiệm Hiệu trưởng {TRUONG};
+Xét đề nghị của …………………………………………,
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Bổ nhiệm các ông (bà) có tên sau giữ chức vụ tổ trưởng, tổ phó chuyên môn năm học {NAMHOC}:
+#TB: STT|Họ và tên|Tổ chuyên môn|Chức vụ
+#TB: 1|……………………|……………|Tổ trưởng
+#TB: 2|……………………|……………|Tổ phó
+#B: Điều 2. Tổ trưởng, tổ phó có nhiệm vụ và quyền hạn theo quy định tại Điều lệ trường; được hưởng phụ cấp và chế độ theo quy định hiện hành.
+#B: Điều 3. Quyết định có hiệu lực kể từ ngày ký. Các ông (bà) có tên tại Điều 1 và các bộ phận liên quan chịu trách nhiệm thi hành Quyết định này./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Lưu: VT.
+
+@@ Quyết định phân công nhiệm vụ năm học | Quyết định | phan cong chuyen mon, phan cong nhiem vu, giang day
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc phân công nhiệm vụ cho cán bộ, giáo viên, nhân viên năm học {NAMHOC}
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ Điều lệ trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học;
+Căn cứ Thông tư số 05/2025/TT-BGDĐT quy định chế độ làm việc đối với giáo viên phổ thông, dự bị đại học;
+Căn cứ tình hình đội ngũ và nhiệm vụ năm học {NAMHOC} của nhà trường,
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Phân công nhiệm vụ cho cán bộ, giáo viên, nhân viên năm học {NAMHOC} (có danh sách kèm theo).
+#B: Điều 2. Cán bộ, giáo viên, nhân viên có trách nhiệm thực hiện nhiệm vụ được phân công theo đúng quy định.
+#B: Điều 3. Quyết định có hiệu lực kể từ ngày …/…/{NAM}. Các tổ chuyên môn, bộ phận và cá nhân có tên trong danh sách chịu trách nhiệm thi hành./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Lưu: VT.
+#C: DANH SÁCH PHÂN CÔNG NHIỆM VỤ
+#TB: STT|Họ và tên|Tổ|Môn/Lớp giảng dạy|Số tiết/tuần|Kiêm nhiệm|Tổng số tiết
+#TB: 1|……………|……|……|…|……|…
+#TB: 2|……………|……|……|…|……|…
+
+@@ Quyết định thành lập Ban kiểm tra nội bộ | Quyết định | ban kiem tra noi bo, thanh lap ban
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc thành lập Ban kiểm tra nội bộ năm học {NAMHOC}
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ Điều lệ trường học hiện hành; Căn cứ Kế hoạch kiểm tra nội bộ năm học {NAMHOC} của nhà trường;
+Xét năng lực, phẩm chất của cán bộ, giáo viên,
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Thành lập Ban kiểm tra nội bộ năm học {NAMHOC} gồm các ông (bà) có tên sau:
+#TB: STT|Họ và tên|Chức vụ|Nhiệm vụ trong Ban
+#TB: 1|{HIEUTRUONG}|Hiệu trưởng|Trưởng ban
+#TB: 2|……………………|Phó Hiệu trưởng|Phó trưởng ban
+#TB: 3|……………………|Tổ trưởng|Thành viên
+#B: Điều 2. Ban kiểm tra có nhiệm vụ thực hiện công tác kiểm tra nội bộ theo kế hoạch; Ban tự giải thể sau khi hoàn thành nhiệm vụ.
+#B: Điều 3. Quyết định có hiệu lực kể từ ngày ký. Các ông (bà) có tên tại Điều 1 chịu trách nhiệm thi hành Quyết định này./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Lưu: VT.
+
+@@ Quyết định thành lập Hội đồng thi đua khen thưởng | Quyết định | hoi dong thi dua, khen thuong, thanh lap hoi dong
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc thành lập Hội đồng Thi đua - Khen thưởng năm học {NAMHOC}
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ Luật Thi đua, khen thưởng năm 2022; Căn cứ Nghị định số 98/2023/NĐ-CP ngày 31/12/2023 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thi đua, khen thưởng;
+Căn cứ Thông tư hướng dẫn công tác thi đua, khen thưởng ngành Giáo dục hiện hành,
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Thành lập Hội đồng Thi đua - Khen thưởng {TRUONG} năm học {NAMHOC} gồm:
+#TB: STT|Họ và tên|Chức vụ|Nhiệm vụ
+#TB: 1|{HIEUTRUONG}|Hiệu trưởng|Chủ tịch
+#TB: 2|……………………|Chủ tịch Công đoàn|Phó Chủ tịch
+#TB: 3|……………………|……………|Thư ký
+#TB: 4|……………………|……………|Ủy viên
+#B: Điều 2. Hội đồng có nhiệm vụ tham mưu cho Hiệu trưởng về công tác thi đua, khen thưởng; xét, đề nghị các danh hiệu thi đua, hình thức khen thưởng theo quy định.
+#B: Điều 3. Quyết định có hiệu lực kể từ ngày ký. Các ông (bà) có tên tại Điều 1 chịu trách nhiệm thi hành./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Lưu: VT.
+
+@@ Quyết định khen thưởng | Quyết định | khen thuong, tang giay khen, quyet dinh khen
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc khen thưởng ……………………………………
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ Luật Thi đua, khen thưởng năm 2022 và các văn bản hướng dẫn thi hành;
+Căn cứ Quy chế thi đua, khen thưởng của nhà trường;
+Xét đề nghị của Hội đồng Thi đua - Khen thưởng nhà trường,
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Tặng Giấy khen cho … tập thể và … cá nhân (có danh sách kèm theo) đã có thành tích ……………………………………………
+#B: Điều 2. Mỗi tập thể được thưởng ……… đồng; mỗi cá nhân được thưởng ……… đồng, trích từ nguồn ………………
+#B: Điều 3. Quyết định có hiệu lực kể từ ngày ký. Bộ phận kế toán, các tập thể và cá nhân có tên tại Điều 1 chịu trách nhiệm thi hành./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Lưu: VT, TĐKT.
+
+@@ Quyết định cử cán bộ đi công tác | Quyết định | cu di cong tac, cong tac, tap huan, cu di hoc
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc cử cán bộ, giáo viên đi công tác
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ Công văn/Giấy triệu tập số …/… ngày …/…/{NAM} của ……………………… về việc ………………;
+Căn cứ nhu cầu công tác của đơn vị,
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Cử các ông (bà) có tên sau đi công tác:
+#TB: STT|Họ và tên|Chức vụ|Ghi chú
+#TB: 1|……………………|……………|
+Nội dung: ……………………………………; Địa điểm: ……………………; Thời gian: từ ngày …/…/{NAM} đến ngày …/…/{NAM}.
+#B: Điều 2. Các ông (bà) có tên tại Điều 1 được hưởng chế độ công tác phí theo quy chế chi tiêu nội bộ của đơn vị.
+#B: Điều 3. Quyết định có hiệu lực kể từ ngày ký. Bộ phận kế toán và các ông (bà) có tên tại Điều 1 chịu trách nhiệm thi hành./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Lưu: VT.
+
+@@ Quyết định thành lập đội tuyển học sinh giỏi | Quyết định | doi tuyen, hoc sinh gioi, hsg, quyet dinh doi tuyen
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc thành lập đội tuyển học sinh giỏi năm học {NAMHOC}
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ Kế hoạch bồi dưỡng học sinh giỏi năm học {NAMHOC}; Căn cứ kết quả thi chọn đội tuyển ngày …/…/{NAM},
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Thành lập đội tuyển học sinh giỏi các môn văn hóa năm học {NAMHOC} gồm … học sinh (có danh sách kèm theo).
+#B: Điều 2. Phân công giáo viên bồi dưỡng:
+#TB: STT|Môn|Giáo viên phụ trách|Số học sinh
+#TB: 1|{MON}|……………………|…
+#B: Điều 3. Quyết định có hiệu lực kể từ ngày ký. Các tổ chuyên môn, giáo viên và học sinh có tên chịu trách nhiệm thi hành./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Lưu: VT.
+
+@@ Quyết định ban hành quy chế | Quyết định | ban hanh quy che, chi tieu noi bo, quy che dan chu, noi quy
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc ban hành Quy chế ………………………………… năm {NAM}
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ ……………………………………………………………………………………;
+Căn cứ Nghị quyết Hội nghị viên chức, người lao động năm học {NAMHOC} ngày …/…/{NAM},
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Ban hành kèm theo Quyết định này Quy chế ………………………………… của {TRUONG}.
+#B: Điều 2. Quyết định có hiệu lực kể từ ngày ký và thay thế Quyết định số …/QĐ-{TRUONG_VT} ngày …/…/…… .
+#B: Điều 3. Các bộ phận, cán bộ, giáo viên, nhân viên trong nhà trường chịu trách nhiệm thi hành Quyết định này./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Cơ quan quản lý cấp trên;- Lưu: VT.
+
+@@ Quyết định thành lập Ban tổ chức | Quyết định | ban to chuc, hoi thi, su kien, le, thanh lap ban
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc thành lập Ban tổ chức ………………………………
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ Kế hoạch số …/KH-{TRUONG_VT} ngày …/…/{NAM} về việc tổ chức ………………………;
+Xét năng lực của cán bộ, giáo viên,
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Thành lập Ban tổ chức ……………………………… gồm các ông (bà) có tên sau:
+#TB: STT|Họ và tên|Chức vụ|Nhiệm vụ
+#TB: 1|{HIEUTRUONG}|Hiệu trưởng|Trưởng ban
+#TB: 2|……………………|……………|Phó trưởng ban
+#TB: 3|……………………|……………|Thành viên
+#B: Điều 2. Ban tổ chức có nhiệm vụ xây dựng chương trình, phân công nhiệm vụ và tổ chức thực hiện theo Kế hoạch; tự giải thể sau khi hoàn thành nhiệm vụ.
+#B: Điều 3. Quyết định có hiệu lực kể từ ngày ký. Các ông (bà) có tên tại Điều 1 chịu trách nhiệm thi hành./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Lưu: VT.
+
+@@ Quyết định kỷ luật học sinh | Quyết định | ky luat hoc sinh, xu ly vi pham, hoc sinh vi pham
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: QUYẾT ĐỊNH
+#S: Về việc áp dụng biện pháp kỷ luật đối với học sinh
+#C: HIỆU TRƯỞNG {TRUONG}
+Căn cứ Điều lệ trường học và quy định hiện hành của Bộ GD&ĐT về khen thưởng, kỷ luật học sinh;
+Căn cứ Biên bản họp Hội đồng kỷ luật ngày …/…/{NAM},
+#C: QUYẾT ĐỊNH:
+#B: Điều 1. Áp dụng biện pháp kỷ luật ……………………… đối với học sinh ……………………………, lớp {LOP}.
+Lý do: ……………………………………………………………………………………
+#B: Điều 2. Giáo viên chủ nhiệm, Đoàn Thanh niên và gia đình học sinh có trách nhiệm phối hợp theo dõi, giúp đỡ học sinh tiến bộ.
+#B: Điều 3. Quyết định có hiệu lực kể từ ngày ký. Giáo viên chủ nhiệm lớp {LOP}, học sinh có tên tại Điều 1 và cha mẹ học sinh chịu trách nhiệm thi hành./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như Điều 3;- Lưu: VT, hồ sơ HS.
+
+@@ Tờ trình xin kinh phí | Tờ trình - Công văn - Thông báo | to trinh, kinh phi, xin kinh phi, du toan
+#HD: Số: …/TTr-{TRUONG_VT}
+#T: TỜ TRÌNH
+#S: Về việc đề nghị cấp kinh phí ……………………………………
+#K: Kính gửi: ……………………………………………
+Căn cứ ……………………………………………………………………………………;
+Căn cứ tình hình thực tế tại đơn vị, {TRUONG} kính trình ……………… xem xét cấp kinh phí như sau:
+#H: 1. Sự cần thiết
+……………………………………………………………………………………………
+#H: 2. Nội dung và dự toán kinh phí
+#TB: STT|Nội dung|Đơn vị tính|Số lượng|Đơn giá (đồng)|Thành tiền (đồng)
+#TB: 1|……………………|……|…|……|……
+#TB: 2|……………………|……|…|……|……
+#TB: |Tổng cộng||||……
+(Bằng chữ: ………………………………………………………………… đồng)
+#H: 3. Đề nghị
+Kính đề nghị ……………… xem xét, phê duyệt để đơn vị có cơ sở triển khai thực hiện./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như trên;- Lưu: VT, KT.
+
+@@ Tờ trình đề nghị khen thưởng | Tờ trình - Công văn - Thông báo | to trinh khen thuong, de nghi khen, thi dua
+#HD: Số: …/TTr-{TRUONG_VT}
+#T: TỜ TRÌNH
+#S: Về việc đề nghị khen thưởng năm học {NAMHOC}
+#K: Kính gửi: ……………………………………………
+Căn cứ Luật Thi đua, khen thưởng năm 2022 và các văn bản hướng dẫn thi hành;
+Căn cứ kết quả bình xét của Hội đồng Thi đua - Khen thưởng {TRUONG} ngày …/…/{NAM},
+{TRUONG} kính đề nghị ……………… xét tặng:
+#TB: STT|Tên tập thể/cá nhân|Chức vụ, đơn vị|Hình thức đề nghị|Ghi chú
+#TB: 1|……………………|……………|……………|
+#TB: 2|……………………|……………|……………|
+(Hồ sơ kèm theo: Biên bản họp Hội đồng TĐKT, báo cáo thành tích, …)
+Kính đề nghị ……………… xem xét, quyết định./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như trên;- Lưu: VT, TĐKT.
+
+@@ Tờ trình đề nghị phê duyệt | Tờ trình - Công văn - Thông báo | to trinh phe duyet, de nghi phe duyet, ke hoach
+#HD: Số: …/TTr-{TRUONG_VT}
+#T: TỜ TRÌNH
+#S: Về việc đề nghị phê duyệt ……………………………………
+#K: Kính gửi: ……………………………………………
+#H: I. CĂN CỨ ĐỀ XUẤT
+……………………………………………………………………………………………
+#H: II. NỘI DUNG ĐỀ NGHỊ PHÊ DUYỆT
+……………………………………………………………………………………………
+#H: III. KIẾN NGHỊ
+{TRUONG} kính trình ……………… xem xét, phê duyệt./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như trên;- Lưu: VT.
+
+@@ Công văn hành chính (mẫu chung) | Tờ trình - Công văn - Thông báo | cong van, van ban, gui so, gui phong
+#HD: Số: …/{TRUONG_VT}|V/v ……………………………………
+#K: Kính gửi: ……………………………………………
+Thực hiện ……………………………………………………………………………………,
+{TRUONG} ……………………………………………………………………………… như sau:
+1. ……………………………………………………………………………………………
+2. ……………………………………………………………………………………………
+Mọi thông tin chi tiết xin liên hệ: Ông/Bà {HOTEN}, điện thoại: {SDT}.
+Trân trọng./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như trên;- Lưu: VT.
+
+@@ Công văn xin ý kiến chỉ đạo | Tờ trình - Công văn - Thông báo | xin y kien, cong van de nghi, xin chu truong
+#HD: Số: …/{TRUONG_VT}|V/v xin ý kiến chỉ đạo về …………………
+#K: Kính gửi: ……………………………………………
+Hiện nay, {TRUONG} đang gặp vướng mắc trong việc …………………………………, cụ thể như sau:
+……………………………………………………………………………………………
+Để có cơ sở triển khai thực hiện đúng quy định, {TRUONG} kính đề nghị ……………… cho ý kiến chỉ đạo về các nội dung sau:
+1. ……………………………………………………………………………………………
+2. ……………………………………………………………………………………………
+Kính mong nhận được sự quan tâm, chỉ đạo của ………………/.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như trên;- Lưu: VT.
+
+@@ Thông báo (mẫu chung) | Tờ trình - Công văn - Thông báo | thong bao, thong bao chung
+#HD: Số: …/TB-{TRUONG_VT}
+#T: THÔNG BÁO
+#S: Về việc ……………………………………
+Căn cứ ……………………………………………………………………………………;
+{TRUONG} thông báo đến toàn thể cán bộ, giáo viên, nhân viên và học sinh nội dung sau:
+1. ……………………………………………………………………………………………
+2. ……………………………………………………………………………………………
+Đề nghị các bộ phận, cá nhân có liên quan nghiêm túc thực hiện./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- CB, GV, NV;- Lưu: VT.
+
+@@ Thông báo họp | Tờ trình - Công văn - Thông báo | thong bao hop, trieu tap hop, hop hoi dong
+#HD: Số: …/TB-{TRUONG_VT}
+#T: THÔNG BÁO
+#S: Về việc tổ chức họp ……………………………………
+{TRUONG} thông báo tổ chức họp ……………………………… như sau:
+1. Thời gian: … giờ … phút, ngày …/…/{NAM}.
+2. Địa điểm: ………………………………………………
+3. Thành phần: ……………………………………………
+4. Nội dung: ………………………………………………
+5. Chuẩn bị: ………………………………………………
+Đề nghị các thành phần được mời tham dự đầy đủ, đúng giờ./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như thành phần;- Lưu: VT.
+
+@@ Thông báo lịch kiểm tra, thi | Tờ trình - Công văn - Thông báo | lich thi, lich kiem tra, kiem tra cuoi ky, giua ky
+#HD: Số: …/TB-{TRUONG_VT}
+#T: THÔNG BÁO
+#S: Lịch kiểm tra ……………………… năm học {NAMHOC}
+{TRUONG} thông báo lịch kiểm tra ……………………… như sau:
+#TB: Ngày|Buổi|Khối|Môn kiểm tra|Thời gian làm bài|Giờ phát đề|Giờ bắt đầu
+#TB: …/…/{NAM}|Sáng|……|……|… phút|……|……
+#TB: …/…/{NAM}|Chiều|……|……|… phút|……|……
+Lưu ý: Học sinh có mặt trước giờ kiểm tra 15 phút; mang theo dụng cụ học tập được phép theo quy định. Giáo viên coi kiểm tra theo phân công riêng.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- GV, HS;- Lưu: VT.
+
+@@ Thông báo nghỉ lễ, Tết | Tờ trình - Công văn - Thông báo | nghi le, nghi tet, lich nghi, quoc khanh, 30/4
+#HD: Số: …/TB-{TRUONG_VT}
+#T: THÔNG BÁO
+#S: Về việc nghỉ ……………………… năm {NAM}
+Căn cứ Bộ luật Lao động năm 2019 và thông báo của ……………………… về việc nghỉ ………………;
+{TRUONG} thông báo lịch nghỉ như sau:
+1. Thời gian nghỉ: từ ngày …/…/{NAM} đến hết ngày …/…/{NAM}.
+2. Học sinh đi học trở lại vào ngày …/…/{NAM}.
+3. Trong thời gian nghỉ, phân công trực: …………………………………………
+Đề nghị cán bộ, giáo viên, nhân viên nhắc nhở học sinh đảm bảo an toàn trong dịp nghỉ./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- CB, GV, NV, HS;- Lưu: VT.
+
+@@ Thông báo tuyển sinh | Tờ trình - Công văn - Thông báo | tuyen sinh, lop 10, lop 6, lop 1, ho so nhap hoc
+#HD: Số: …/TB-{TRUONG_VT}
+#T: THÔNG BÁO
+#S: Tuyển sinh vào lớp …… năm học {NAMHOC}
+#H: 1. Chỉ tiêu tuyển sinh
+Số lớp: …; số học sinh: …
+#H: 2. Đối tượng, điều kiện dự tuyển
+……………………………………………………………………………………………
+#H: 3. Phương thức tuyển sinh
+……………………………………………………………………………………………
+#H: 4. Hồ sơ
+……………………………………………………………………………………………
+#H: 5. Thời gian, địa điểm nhận hồ sơ
+Từ ngày …/…/{NAM} đến ngày …/…/{NAM}, tại ……………………
+Thông tin chi tiết liên hệ: ……………………, điện thoại: {SDT}./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Phòng/Sở GD&ĐT;- Niêm yết, website;- Lưu: VT.
+
+@@ Giấy mời họp | Giấy tờ hành chính | giay moi, moi hop, hoi nghi
+#HD: Số: …/GM-{TRUONG_VT}
+#T: GIẤY MỜI
+#S: Dự ……………………………………
+#K: Kính gửi: ……………………………………………
+{TRUONG} trân trọng kính mời …………………… đến dự ……………………………………
+Thời gian: … giờ … phút, ngày …/…/{NAM}.
+Địa điểm: ……………………………………………………
+Nội dung: ……………………………………………………
+Rất mong ……………… đến dự đầy đủ, đúng giờ./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như trên;- Lưu: VT.
+
+@@ Giấy mời cha mẹ học sinh | Giấy tờ hành chính | moi phu huynh, cha me hoc sinh, hop phu huynh
+#HD: Số: …/GM-{TRUONG_VT}
+#T: GIẤY MỜI
+#S: Họp cha mẹ học sinh
+#K: Kính gửi: Ông/Bà …………………………… Phụ huynh em ……………………… Lớp {LOP}
+{TRUONG} trân trọng kính mời Ông/Bà đến dự buổi họp cha mẹ học sinh lớp {LOP}.
+Thời gian: … giờ … phút, ngày …/…/{NAM}.
+Địa điểm: Phòng học lớp {LOP} - {TRUONG}.
+Nội dung: Thông báo kết quả học tập, rèn luyện của học sinh và trao đổi các nội dung phối hợp giáo dục.
+Rất mong Ông/Bà sắp xếp thời gian đến dự đầy đủ, đúng giờ. Mọi chi tiết xin liên hệ giáo viên chủ nhiệm {HOTEN}, điện thoại: {SDT}./.
+#KY2: GIÁO VIÊN CHỦ NHIỆM={HOTEN}|HIỆU TRƯỞNG
+
+@@ Giấy giới thiệu | Giấy tờ hành chính | gioi thieu, giay gioi thieu, lien he cong tac
+#HD: Số: …/GGT-{TRUONG_VT}
+#T: GIẤY GIỚI THIỆU
+#K: Kính gửi: ……………………………………………
+{TRUONG} trân trọng giới thiệu:
+Ông/Bà: ……………………………………………
+Chức vụ: ……………………………………………
+Được cử đến: ………………………………………
+Về việc: ……………………………………………
+Đề nghị Quý cơ quan tạo điều kiện để Ông/Bà ………………… hoàn thành nhiệm vụ.
+Giấy giới thiệu có giá trị đến hết ngày …/…/{NAM}./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Như trên;- Lưu: VT.
+
+@@ Giấy ủy quyền | Giấy tờ hành chính | uy quyen, giay uy quyen, nhan thay
+#QH
+#T: GIẤY ỦY QUYỀN
+#H: I. BÊN ỦY QUYỀN
+Họ và tên: {HOTEN}; Ngày sinh: …/…/……; Số CCCD: ………………… cấp ngày …/…/…… tại ……………
+Địa chỉ: ……………………………………………………; Điện thoại: {SDT}.
+#H: II. BÊN NHẬN ỦY QUYỀN
+Họ và tên: ……………………………; Ngày sinh: …/…/……; Số CCCD: ………………… cấp ngày …/…/…… tại ……………
+Địa chỉ: ……………………………………………………; Điện thoại: ……………………
+#H: III. NỘI DUNG ỦY QUYỀN
+……………………………………………………………………………………………
+#H: IV. THỜI HẠN ỦY QUYỀN
+Từ ngày …/…/{NAM} đến ngày …/…/{NAM}.
+Hai bên cam kết chịu trách nhiệm trước pháp luật về nội dung ủy quyền nêu trên.
+#R: {DIADANH}, {NGAY}
+#KY2: BÊN NHẬN ỦY QUYỀN|BÊN ỦY QUYỀN
+
+@@ Giấy xác nhận | Giấy tờ hành chính | xac nhan, xac nhan cong tac, xac nhan hoc sinh dang hoc
+#HD: Số: …/GXN-{TRUONG_VT}
+#T: GIẤY XÁC NHẬN
+#C: HIỆU TRƯỞNG {TRUONG}
+#C: XÁC NHẬN:
+Ông/Bà/Em: ……………………………………… Ngày sinh: …/…/……
+Số CCCD/Mã định danh: ……………………………………
+Hiện đang ……………………… (công tác/học tập) tại {TRUONG}; Chức vụ/Lớp: ……………
+Nội dung xác nhận: ……………………………………………………………………
+Giấy xác nhận được cấp để …………………………………………………………./.
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Đương sự;- Lưu: VT.
+
+@@ Giấy đi đường | Giấy tờ hành chính | di duong, cong tac phi, thanh toan cong tac
+#HD: Số: …/GĐĐ
+#T: GIẤY ĐI ĐƯỜNG
+Cấp cho: ………………………………………… Chức vụ: ………………………
+Được cử đi công tác tại: ………………………………………………………
+Theo Quyết định/Giấy mời số: …/… ngày …/…/{NAM}.
+Từ ngày …/…/{NAM} đến ngày …/…/{NAM}.
+#TB: Nơi đi, nơi đến|Ngày|Phương tiện sử dụng|Độ dài chặng đường|Thời gian lưu trú|Lý do lưu trú|Chứng nhận của cơ quan nơi công tác
+#TB: Nơi đi: …………|…/…|……|… km|……|……|
+#TB: Nơi đến: …………|…/…|……|… km|……|……|
+#TB: Nơi đi: …………|…/…|……|… km|……|……|
+#TB: Nơi đến: …………|…/…|……|… km|……|……|
+Vé người, cước phí, khoán phương tiện, phụ cấp lưu trú: ……………………………
+#KY: HIỆU TRƯỞNG
+
+@@ Giấy đề nghị thanh toán | Giấy tờ hành chính | thanh toan, de nghi thanh toan, chung tu
+#C: Đơn vị: {TRUONG}
+#T: GIẤY ĐỀ NGHỊ THANH TOÁN
+#C: Ngày … tháng … năm {NAM}
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Họ và tên người đề nghị thanh toán: {HOTEN}
+Bộ phận (hoặc địa chỉ): {TO}
+Nội dung thanh toán: ………………………………………………………………………
+Số tiền: ……………………… đồng (Viết bằng chữ: …………………………………………………… đồng)
+Kèm theo … chứng từ gốc.
+#KY3: NGƯỜI ĐỀ NGHỊ={HOTEN}|KẾ TOÁN|THỦ TRƯỞNG ĐƠN VỊ
+
+@@ Giấy đề nghị tạm ứng | Giấy tờ hành chính | tam ung, de nghi tam ung
+#C: Đơn vị: {TRUONG}
+#T: GIẤY ĐỀ NGHỊ TẠM ỨNG
+#C: Ngày … tháng … năm {NAM}
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tên tôi là: {HOTEN}
+Bộ phận (hoặc địa chỉ): {TO}
+Đề nghị cho tạm ứng số tiền: ……………… đồng (Viết bằng chữ: ……………………………………………… đồng)
+Lý do tạm ứng: ……………………………………………………………………………
+Thời hạn thanh toán: ……………………………………………………………………
+#KY3: NGƯỜI ĐỀ NGHỊ TẠM ỨNG={HOTEN}|KẾ TOÁN|THỦ TRƯỞNG ĐƠN VỊ
+
+@@ Phiếu đề xuất mua sắm, sửa chữa | Giấy tờ hành chính | de xuat mua sam, sua chua, thiet bi, vat tu
+#C: {TRUONG}
+#T: PHIẾU ĐỀ XUẤT
+#S: Mua sắm, sửa chữa tài sản, thiết bị
+Người đề xuất: {HOTEN}; Bộ phận: {TO}; Ngày đề xuất: …/…/{NAM}.
+Lý do đề xuất: …………………………………………………………………………
+#TB: STT|Tên tài sản/thiết bị/vật tư|Quy cách, thông số|Đơn vị tính|Số lượng|Dự kiến kinh phí|Ghi chú
+#TB: 1|……………………|……………|……|…|……|
+#TB: 2|……………………|……………|……|…|……|
+#KY3: NGƯỜI ĐỀ XUẤT={HOTEN}|BỘ PHẬN QUẢN LÝ TÀI SẢN|HIỆU TRƯỞNG DUYỆT
+
+@@ Hợp đồng thỉnh giảng | Giấy tờ hành chính | hop dong, thinh giang, hop dong lao dong, hop dong lam viec
+#HD: Số: …/HĐ-{TRUONG_VT}
+#T: HỢP ĐỒNG THỈNH GIẢNG
+Căn cứ Bộ luật Dân sự năm 2015; Căn cứ quy định hiện hành về chế độ thỉnh giảng trong cơ sở giáo dục;
+Căn cứ nhu cầu giảng dạy của {TRUONG};
+Hôm nay, ngày …/…/{NAM}, tại {TRUONG}, chúng tôi gồm:
+#B: BÊN A: {TRUONG}
+Đại diện: Ông/Bà {HIEUTRUONG}; Chức vụ: Hiệu trưởng. Địa chỉ: ……………………………; Điện thoại: ……………
+#B: BÊN B: Ông/Bà ………………………………
+Ngày sinh: …/…/……; Số CCCD: ……………; Trình độ: ……………; Đơn vị công tác: ……………
+Số tài khoản: ……………… tại Ngân hàng ………………
+Hai bên thỏa thuận ký kết hợp đồng thỉnh giảng với các điều khoản sau:
+#B: Điều 1. Nội dung công việc
+Bên B giảng dạy môn ……… cho các lớp ………; số tiết: … tiết/tuần; thời gian từ …/…/{NAM} đến …/…/……
+#B: Điều 2. Thù lao và phương thức thanh toán
+Mức thù lao: ……… đồng/tiết; thanh toán ……… vào ………………
+#B: Điều 3. Quyền và nghĩa vụ của các bên
+……………………………………………………………………………………………
+#B: Điều 4. Điều khoản chung
+Hợp đồng được lập thành 02 bản có giá trị pháp lý như nhau, mỗi bên giữ 01 bản./.
+#KY2: BÊN B|BÊN A
+
+@@ Đơn xin phép nghỉ học | Học sinh & phụ huynh | nghi hoc, xin phep nghi hoc, phu huynh xin nghi
+#QH
+#T: ĐƠN XIN PHÉP NGHỈ HỌC
+#K: Kính gửi: - Ban giám hiệu {TRUONG};
+#K: - Giáo viên chủ nhiệm lớp {LOP}.
+Tôi tên là: ……………………………… là cha/mẹ (người giám hộ) của học sinh: ………………………… Lớp: {LOP}.
+Nay tôi làm đơn này xin phép cho con tôi được nghỉ học … ngày, từ ngày …/…/{NAM} đến hết ngày …/…/{NAM}.
+Lý do: …………………………………………………………………………………………
+Tôi xin hứa sẽ nhắc nhở con chép bài, học bù đầy đủ những nội dung trong thời gian nghỉ.
+Kính mong Ban giám hiệu và giáo viên chủ nhiệm chấp thuận. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: HỌC SINH|PHỤ HUYNH HỌC SINH
+
+@@ Đơn xin chuyển trường | Học sinh & phụ huynh | chuyen truong, xin chuyen truong, hoc sinh chuyen di
+#QH
+#T: ĐƠN XIN CHUYỂN TRƯỜNG
+#K: Kính gửi: - Hiệu trưởng {TRUONG};
+#K: - Hiệu trưởng trường ……………………………………
+Tôi tên là: ……………………………… là cha/mẹ (người giám hộ) của học sinh: …………………………
+Sinh ngày: …/…/……; Hiện đang học lớp: {LOP} - {TRUONG}.
+Kết quả cuối năm/học kỳ: Rèn luyện: ………; Học tập: ………
+Nay tôi làm đơn xin cho con tôi được chuyển đến học lớp …… tại trường ……………………………
+Lý do: …………………………………………………………………………………………
+Tôi xin cam kết thực hiện đúng các quy định về chuyển trường hiện hành.
+Kính mong Hiệu trưởng hai trường xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY3: Ý KIẾN TRƯỜNG ĐI|Ý KIẾN TRƯỜNG ĐẾN|NGƯỜI LÀM ĐƠN
+
+@@ Đơn đề nghị miễn, giảm học phí | Học sinh & phụ huynh | mien giam hoc phi, ho tro chi phi hoc tap, ho ngheo
+#QH
+#T: ĐƠN ĐỀ NGHỊ MIỄN, GIẢM HỌC PHÍ
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Họ và tên: ……………………………… (cha/mẹ hoặc người giám hộ)
+Là cha/mẹ (người giám hộ) của em: ……………………………… Sinh ngày: …/…/……
+Hiện đang học tại lớp: {LOP} - {TRUONG}.
+Thuộc đối tượng: …………………………………………………………… (hộ nghèo, cận nghèo, con thương binh, …)
+Căn cứ Nghị định số 238/2025/NĐ-CP của Chính phủ quy định về chính sách học phí, miễn, giảm, hỗ trợ học phí, hỗ trợ chi phí học tập và các văn bản hướng dẫn hiện hành, tôi làm đơn này đề nghị được xem xét miễn, giảm học phí theo quy định.
+Hồ sơ kèm theo: ………………………………………………………………………
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI LÀM ĐƠN
+
+@@ Đơn xin phúc khảo bài thi | Học sinh & phụ huynh | phuc khao, cham lai, khieu nai diem
+#QH
+#T: ĐƠN XIN PHÚC KHẢO BÀI THI
+#K: Kính gửi: Hội đồng ……………………………………
+Tôi tên là: ……………………………… Ngày sinh: …/…/……
+Lớp: {LOP}; Số báo danh: ………… Phòng thi: ……
+Đã dự kỳ thi/kiểm tra: ……………………………… tại {TRUONG}.
+Tôi làm đơn này đề nghị phúc khảo bài thi các môn sau:
+#TB: STT|Môn thi|Điểm đã công bố|Ghi chú
+#TB: 1|……………|……|
+#TB: 2|……………|……|
+Tôi xin cam đoan chấp hành nghiêm quy định về phúc khảo bài thi.
+#R: {DIADANH}, {NGAY}
+#KY2: PHỤ HUYNH HỌC SINH|NGƯỜI LÀM ĐƠN
+
+@@ Bản cam kết của cha mẹ học sinh | Học sinh & phụ huynh | cam ket phu huynh, phoi hop giao duc
+#QH
+#T: BẢN CAM KẾT
+#S: Phối hợp giáo dục học sinh năm học {NAMHOC}
+#K: Kính gửi: Ban giám hiệu {TRUONG}
+Tôi tên là: ……………………………… Số điện thoại: ………………
+Là cha/mẹ (người giám hộ) của học sinh: ……………………………… Lớp: {LOP}.
+Tôi xin cam kết:
+1. Thường xuyên liên lạc với giáo viên chủ nhiệm, theo dõi việc học tập, rèn luyện của con.
+2. Nhắc nhở con chấp hành nghiêm nội quy nhà trường, Luật Giao thông đường bộ; không sử dụng điện thoại sai mục đích trong giờ học.
+3. Không để con mang vật dụng nguy hiểm, chất cấm vào trường; phối hợp phòng chống bạo lực học đường.
+4. Tham dự đầy đủ các buổi họp cha mẹ học sinh.
+Nếu con tôi vi phạm, tôi xin chịu trách nhiệm phối hợp cùng nhà trường giáo dục theo quy định.
+#R: {DIADANH}, {NGAY}
+#KY2: HỌC SINH|CHA MẸ HỌC SINH
+
+@@ Bản cam kết của học sinh | Học sinh & phụ huynh | cam ket hoc sinh, an toan giao thong, noi quy
+#QH
+#T: BẢN CAM KẾT
+#S: Thực hiện nội quy nhà trường và an toàn giao thông
+Họ và tên học sinh: ……………………………… Lớp: {LOP}; Trường: {TRUONG}.
+Em xin cam kết thực hiện tốt các nội dung sau:
+1. Chấp hành nghiêm nội quy, quy định của nhà trường; kính trọng thầy cô, đoàn kết bạn bè.
+2. Chấp hành Luật Giao thông đường bộ: đội mũ bảo hiểm khi đi xe đạp điện, xe máy điện; không điều khiển xe máy khi chưa đủ tuổi; không đi hàng ba, hàng tư.
+3. Không tham gia đánh nhau, bạo lực học đường; không sử dụng, tàng trữ chất cấm, thuốc lá điện tử.
+4. Sử dụng mạng xã hội văn minh, an toàn.
+Nếu vi phạm, em xin chịu mọi hình thức xử lý theo quy định.
+#R: {DIADANH}, {NGAY}
+#KY2: CHA MẸ HỌC SINH|HỌC SINH CAM KẾT
+
+@@ Bản tự kiểm điểm của học sinh | Học sinh & phụ huynh | tu kiem diem, ban kiem diem hoc sinh, vi pham
+#QH
+#T: BẢN TỰ KIỂM ĐIỂM
+#K: Kính gửi: - Ban giám hiệu {TRUONG};
+#K: - Giáo viên chủ nhiệm lớp {LOP}.
+Em tên là: ……………………………… Lớp: {LOP}.
+Hôm nay, ngày …/…/{NAM}, em đã có hành vi: ………………………………………………
+Nguyên nhân: ………………………………………………………………………………
+Em nhận thấy hành vi của mình là sai, vi phạm nội quy nhà trường, ảnh hưởng đến ………………………
+Em xin hứa từ nay sẽ ……………………………………………………………………… Nếu tái phạm, em xin chịu mọi hình thức kỷ luật của nhà trường.
+#R: {DIADANH}, {NGAY}
+#KY3: Ý KIẾN CỦA GVCN|Ý KIẾN CỦA PHỤ HUYNH|NGƯỜI VIẾT KIỂM ĐIỂM
+
+@@ Phiếu liên lạc gửi gia đình | Học sinh & phụ huynh | phieu lien lac, thong bao ket qua, so lien lac
+#C: {TRUONG}
+#T: PHIẾU LIÊN LẠC
+#S: Học kỳ … - Năm học {NAMHOC}
+#K: Kính gửi: Ông/Bà …………………………… Phụ huynh em ……………………… Lớp {LOP}
+Nhà trường xin thông báo kết quả học tập, rèn luyện của em như sau:
+#TB: Môn học|Điểm/Mức đánh giá|Nhận xét
+#TB: ……………|……|……………
+#TB: ……………|……|……………
+Kết quả rèn luyện: ………; Kết quả học tập: ………; Số buổi nghỉ: … (có phép: …; không phép: …)
+Nhận xét của giáo viên chủ nhiệm: ……………………………………………………
+Ý kiến của gia đình: ……………………………………………………………………
+#KY2: PHỤ HUYNH HỌC SINH|GIÁO VIÊN CHỦ NHIỆM
+
+@@ Phiếu lấy ý kiến cha mẹ học sinh | Học sinh & phụ huynh | khao sat, lay y kien, tham do, phu huynh
+#C: {TRUONG}
+#T: PHIẾU LẤY Ý KIẾN CHA MẸ HỌC SINH
+#S: V/v ……………………………………………
+Họ và tên cha/mẹ học sinh: ……………………………… Học sinh: ………………… Lớp: {LOP}.
+Xin Ông/Bà vui lòng đánh dấu (X) vào ô lựa chọn:
+#TB: STT|Nội dung lấy ý kiến|Đồng ý|Không đồng ý|Ý kiến khác
+#TB: 1|……………………………|☐|☐|
+#TB: 2|……………………………|☐|☐|
+#TB: 3|……………………………|☐|☐|
+Ý kiến, đề xuất khác: ……………………………………………………………………
+Trân trọng cảm ơn sự hợp tác của Quý phụ huynh!
+#KYD: CHA MẸ HỌC SINH
+
+@@ Đơn xin vào Đoàn | Học sinh & phụ huynh | vao doan, ket nap doan, doan thanh nien
+#C: ĐOÀN TNCS HỒ CHÍ MINH
+#T: ĐƠN XIN VÀO ĐOÀN
+#K: Kính gửi: Ban Chấp hành Đoàn trường {TRUONG}
+Tôi tên là: ……………………………… Ngày sinh: …/…/……; Dân tộc: ……; Tôn giáo: ……
+Quê quán: ……………………………………………………; Lớp: {LOP}.
+Sau khi được học tập, tìm hiểu về Điều lệ Đoàn TNCS Hồ Chí Minh, tôi nhận thức được Đoàn là tổ chức chính trị - xã hội của thanh niên Việt Nam do Đảng Cộng sản Việt Nam và Chủ tịch Hồ Chí Minh sáng lập, lãnh đạo và rèn luyện.
+Tôi tự nguyện làm đơn xin vào Đoàn. Nếu được kết nạp, tôi xin hứa: chấp hành nghiêm Điều lệ Đoàn, tích cực học tập, rèn luyện, tham gia các hoạt động của Đoàn và phấn đấu trở thành đoàn viên tốt.
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI LÀM ĐƠN
+
+@@ Bản đăng ký thi đua | Thi đua - Đoàn thể - Sự kiện | dang ky thi dua, danh hieu, chi tieu thi dua
+#QH
+#T: BẢN ĐĂNG KÝ THI ĐUA
+#S: Năm học {NAMHOC}
+#K: Kính gửi: Hội đồng Thi đua - Khen thưởng {TRUONG}
+Họ và tên: {HOTEN}; Chức vụ: {CHUCVU}; Tổ: {TO}; Môn: {MON}.
+#H: I. ĐĂNG KÝ DANH HIỆU THI ĐUA
+☐ Lao động tiên tiến ☐ Chiến sĩ thi đua cơ sở ☐ Giấy khen ☐ Bằng khen ☐ Khác: ………
+#H: II. ĐĂNG KÝ CHỈ TIÊU CỤ THỂ
+1. Chất lượng giảng dạy bộ môn: ……………………………………………………
+2. Công tác chủ nhiệm (nếu có): ……………………………………………………
+3. Học sinh giỏi, giáo viên giỏi: ……………………………………………………
+4. Sáng kiến, đề tài: …………………………………………………………………
+5. Xếp loại viên chức: ………………………………………………………………
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI ĐĂNG KÝ={HOTEN}
+
+@@ Phiếu đánh giá, xếp loại viên chức | Thi đua - Đoàn thể - Sự kiện | danh gia vien chuc, xep loai, nghi dinh 90, phieu danh gia
+#QH
+#T: PHIẾU ĐÁNH GIÁ VÀ PHÂN LOẠI VIÊN CHỨC
+#S: Năm {NAM}
+Họ và tên: {HOTEN}; Chức danh nghề nghiệp: ……………………; Đơn vị công tác: {TRUONG}.
+#H: I. KẾT QUẢ TỰ ĐÁNH GIÁ
+1. Chính trị tư tưởng: ……………………………………………………………
+2. Đạo đức, lối sống: …………………………………………………………………
+3. Tác phong, lề lối làm việc: ………………………………………………………
+4. Ý thức tổ chức kỷ luật: ……………………………………………………………
+5. Kết quả thực hiện nhiệm vụ theo hợp đồng làm việc đã ký kết: ………………
+6. Thái độ phục vụ nhân dân: ………………………………………………………
+Tự đánh giá, phân loại: ☐ Hoàn thành xuất sắc ☐ Hoàn thành tốt ☐ Hoàn thành ☐ Không hoàn thành nhiệm vụ
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI TỰ ĐÁNH GIÁ={HOTEN}
+#H: II. Ý KIẾN NHẬN XÉT CỦA TẬP THỂ ĐƠN VỊ
+……………………………………………………………………………………………
+#H: III. KẾT QUẢ ĐÁNH GIÁ, PHÂN LOẠI CỦA CẤP CÓ THẨM QUYỀN
+Nhận xét: ………………………………… Phân loại: ……………………………
+#KY: HIỆU TRƯỞNG
+
+@@ Phiếu tự đánh giá theo chuẩn nghề nghiệp giáo viên | Thi đua - Đoàn thể - Sự kiện | chuan nghe nghiep, tt20, tu danh gia giao vien, 20/2018
+#C: (Kèm theo Công văn số 4530/BGDĐT-NGCBQLCSGD ngày 01/10/2018 của Bộ GD&ĐT)
+#T: PHIẾU TỰ ĐÁNH GIÁ CỦA GIÁO VIÊN
+#S: (Theo Thông tư 20/2018/TT-BGDĐT) - Năm học {NAMHOC}
+Họ và tên giáo viên: {HOTEN}; Trường: {TRUONG}; Môn dạy: {MON}; Chủ nhiệm lớp: {LOP}.
+#TB: Tiêu chí|Chưa đạt|Đạt|Khá|Tốt|Minh chứng
+#TB: Tiêu chuẩn 1. Phẩm chất nhà giáo|||||
+#TB: Tiêu chí 1. Đạo đức nhà giáo|||||
+#TB: Tiêu chí 2. Phong cách nhà giáo|||||
+#TB: Tiêu chuẩn 2. Phát triển chuyên môn, nghiệp vụ|||||
+#TB: Tiêu chí 3. Phát triển chuyên môn bản thân|||||
+#TB: Tiêu chí 4. Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh|||||
+#TB: Tiêu chí 5. Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh|||||
+#TB: Tiêu chí 6. Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh|||||
+#TB: Tiêu chí 7. Tư vấn và hỗ trợ học sinh|||||
+#TB: Tiêu chuẩn 3. Xây dựng môi trường giáo dục|||||
+#TB: Tiêu chí 8. Xây dựng văn hóa nhà trường|||||
+#TB: Tiêu chí 9. Thực hiện quyền dân chủ trong nhà trường|||||
+#TB: Tiêu chí 10. Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường|||||
+#TB: Tiêu chuẩn 4. Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội|||||
+#TB: Tiêu chí 11. Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh và các bên liên quan|||||
+#TB: Tiêu chí 12. Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện hoạt động dạy học cho học sinh|||||
+#TB: Tiêu chí 13. Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện giáo dục đạo đức, lối sống cho học sinh|||||
+#TB: Tiêu chuẩn 5. Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin|||||
+#TB: Tiêu chí 14. Sử dụng ngoại ngữ hoặc tiếng dân tộc|||||
+#TB: Tiêu chí 15. Ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục|||||
+Điểm mạnh: ………………………………; Những vấn đề cần cải thiện: ………………………………
+Kế hoạch học tập, bồi dưỡng phát triển năng lực nghề nghiệp năm học tiếp theo: ………………
+Tự xếp loại kết quả đánh giá: ………………………
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI TỰ ĐÁNH GIÁ={HOTEN}
+
+@@ Giấy khen | Thi đua - Đoàn thể - Sự kiện | giay khen, khen hoc sinh, khen giao vien
+#HD: Số: …/QĐ-{TRUONG_VT}
+#T: GIẤY KHEN
+#C: HIỆU TRƯỞNG {TRUONG}
+#C: TẶNG
+#T: ………………………………………
+#C: Lớp/Đơn vị: ………………………
+#C: Đã có thành tích ………………………………………………………
+#C: trong năm học {NAMHOC}.
+#R: {DIADANH}, {NGAY}
+#KY: HIỆU TRƯỞNG
+
+@@ Chương trình Hội nghị viên chức, người lao động | Thi đua - Đoàn thể - Sự kiện | hoi nghi vien chuc, hoi nghi can bo, chuong trinh hoi nghi
+#HD: |
+#T: CHƯƠNG TRÌNH
+#S: Hội nghị viên chức, người lao động năm học {NAMHOC}
+#C: (Thời gian: … giờ …, ngày …/…/{NAM}; Địa điểm: ……………………)
+#TB: Thời gian|Nội dung|Người thực hiện
+#TB: …h… - …h…|Đón tiếp đại biểu, ổn định tổ chức|Ban tổ chức
+#TB: …h…|Tuyên bố lý do, giới thiệu đại biểu|……
+#TB: …h…|Bầu Đoàn chủ tịch, thư ký hội nghị|……
+#TB: …h…|Báo cáo kết quả thực hiện nhiệm vụ năm học trước và phương hướng năm học {NAMHOC}|Hiệu trưởng
+#TB: …h…|Báo cáo kết quả thực hiện quy chế dân chủ, quy chế chi tiêu nội bộ|……
+#TB: …h…|Báo cáo hoạt động của Ban Thanh tra nhân dân|Trưởng ban TTND
+#TB: …h…|Thảo luận|Viên chức, người lao động
+#TB: …h…|Ký giao ước thi đua; bầu Ban Thanh tra nhân dân|……
+#TB: …h…|Thông qua Nghị quyết hội nghị; bế mạc|Thư ký, Đoàn chủ tịch
+#KY: BAN TỔ CHỨC
+
+@@ Diễn văn khai giảng năm học | Thi đua - Đoàn thể - Sự kiện | khai giang, dien van, phat bieu khai giang, le khai giang
+#C: {TRUONG}
+#T: DIỄN VĂN KHAI GIẢNG
+#S: Năm học {NAMHOC}
+Kính thưa: Các vị đại biểu, quý vị khách quý;
+Thưa quý vị cha mẹ học sinh, các thầy cô giáo cùng toàn thể các em học sinh thân mến!
+Hòa chung không khí phấn khởi của cả nước bước vào năm học mới, hôm nay {TRUONG} long trọng tổ chức Lễ khai giảng năm học {NAMHOC}. Thay mặt Ban giám hiệu nhà trường, tôi xin gửi tới quý vị đại biểu, quý vị cha mẹ học sinh lời chào trân trọng, lời chúc sức khỏe và lời cảm ơn chân thành nhất.
+Năm học vừa qua, nhà trường đã đạt được những kết quả nổi bật: ……………………………………………………………
+Năm học {NAMHOC}, nhà trường tập trung thực hiện các nhiệm vụ trọng tâm: ……………………………………………………
+Các em học sinh thân mến! ……………………………………………………………………
+Với tinh thần đó, tôi xin tuyên bố khai giảng năm học {NAMHOC}!
+Xin trân trọng cảm ơn!
+#KY: HIỆU TRƯỞNG
+
+@@ Bài phát biểu Ngày Nhà giáo Việt Nam 20/11 | Thi đua - Đoàn thể - Sự kiện | 20/11, nha giao viet nam, phat bieu, dien van
+#C: {TRUONG}
+#T: BÀI PHÁT BIỂU
+#S: Kỷ niệm … năm Ngày Nhà giáo Việt Nam (20/11/1982 - 20/11/{NAM})
+Kính thưa các vị đại biểu, quý vị khách quý;
+Thưa các thầy giáo, cô giáo cùng toàn thể các em học sinh thân mến!
+Trong không khí tưng bừng của những ngày tháng Mười Một, hôm nay {TRUONG} long trọng tổ chức Lễ kỷ niệm … năm Ngày Nhà giáo Việt Nam. ……………………………………
+Ôn lại truyền thống: ……………………………………………………………………
+Kết quả phong trào thi đua chào mừng 20/11: …………………………………………
+Thay mặt Ban giám hiệu, tôi xin gửi tới các thầy cô giáo lời chúc mừng tốt đẹp nhất ……………………
+Xin trân trọng cảm ơn!
+#KY: HIỆU TRƯỞNG
+
+@@ Kế hoạch tổ chức kỷ niệm Ngày Nhà giáo Việt Nam 20/11 | Thi đua - Đoàn thể - Sự kiện | 20/11, ky niem, mit tinh, nha giao
+#HD: Số: …/KH-{TRUONG_VT}
+#T: KẾ HOẠCH
+#S: Tổ chức các hoạt động chào mừng kỷ niệm Ngày Nhà giáo Việt Nam 20/11/{NAM}
+#H: I. MỤC ĐÍCH, YÊU CẦU
+Tôn vinh nhà giáo; giáo dục truyền thống “Tôn sư trọng đạo”; tổ chức trang trọng, thiết thực, tiết kiệm.
+#H: II. NỘI DUNG HOẠT ĐỘNG
+1. Phong trào thi đua “Hoa điểm tốt”, tiết dạy tốt: từ ngày …/… đến …/11/{NAM}.
+2. Hội thi văn nghệ, báo tường, thể thao: ……………………………………
+3. Lễ mít tinh kỷ niệm: … giờ, ngày …/11/{NAM}, tại ……………………
+#H: III. KINH PHÍ
+……………………………………………………………………………………………
+#H: IV. PHÂN CÔNG NHIỆM VỤ
+#TB: Nội dung|Bộ phận/cá nhân phụ trách|Thời gian hoàn thành
+#TB: Trang trí, khánh tiết|……………|……
+#TB: Văn nghệ|……………|……
+#TB: Đón tiếp đại biểu|……………|……
+#KY: HIỆU TRƯỞNG|Nơi nhận:;- Công đoàn, Đoàn TN;- Các tổ;- Lưu: VT.
+
+@@ Đơn xin gia nhập Công đoàn | Thi đua - Đoàn thể - Sự kiện | cong doan, gia nhap cong doan, ket nap cong doan
+#QH
+#T: ĐƠN XIN GIA NHẬP CÔNG ĐOÀN VIỆT NAM
+#K: Kính gửi: Ban Chấp hành Công đoàn cơ sở {TRUONG}
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……; Giới tính: ……
+Nghề nghiệp, chức vụ: {CHUCVU}; Đơn vị công tác: {TRUONG}.
+Trình độ chuyên môn: ………………………; Ngày vào làm việc: …/…/……
+Sau khi nghiên cứu Điều lệ Công đoàn Việt Nam, tôi tán thành và tự nguyện làm đơn xin gia nhập Công đoàn Việt Nam. Nếu được kết nạp, tôi xin hứa chấp hành nghiêm Điều lệ Công đoàn, đóng đoàn phí đầy đủ và tích cực tham gia các hoạt động công đoàn.
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Nghị quyết Hội nghị viên chức, người lao động | Thi đua - Đoàn thể - Sự kiện | nghi quyet hoi nghi, hoi nghi vien chuc, quy che dan chu
+#HD: Số: …/NQ-HNVC
+#T: NGHỊ QUYẾT
+#S: Hội nghị viên chức, người lao động năm học {NAMHOC}
+Căn cứ Luật Thực hiện dân chủ ở cơ sở năm 2022; Căn cứ quy định về tổ chức hội nghị viên chức, người lao động trong cơ quan, đơn vị;
+Hội nghị viên chức, người lao động {TRUONG} năm học {NAMHOC} được tổ chức vào ngày …/…/{NAM}, với … /… đại biểu tham dự,
+#C: QUYẾT NGHỊ:
+#B: 1. Thông qua Báo cáo kết quả thực hiện nhiệm vụ năm học trước và phương hướng, nhiệm vụ năm học {NAMHOC} với các chỉ tiêu chủ yếu sau: ……………………
+#B: 2. Thông qua Quy chế chi tiêu nội bộ, Quy chế thực hiện dân chủ, Quy chế ……… (có sửa đổi, bổ sung: ………).
+#B: 3. Thống nhất kết quả bầu Ban Thanh tra nhân dân gồm: ………………………………
+#B: 4. Giao Hiệu trưởng và Ban Chấp hành Công đoàn tổ chức triển khai thực hiện Nghị quyết.
+Nghị quyết được Hội nghị biểu quyết thông qua với tỷ lệ …% tán thành./.
+#KY2: TM. BCH CÔNG ĐOÀN|TM. ĐOÀN CHỦ TỊCH
+
+# ===== Bo sung: Luong & che do; Hoc sinh & phu huynh =====
+
+@@ Đơn đề nghị nâng bậc lương thường xuyên | Lương & chế độ | nang luong, nang bac luong, nang luong thuong xuyen, nltx, den han nang luong
+#QH
+#T: ĐƠN ĐỀ NGHỊ NÂNG BẬC LƯƠNG THƯỜNG XUYÊN
+#K: Kính gửi: - Hội đồng xét nâng lương {TRUONG};
+#K: - Hiệu trưởng {TRUONG}.
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……
+Chức vụ: {CHUCVU}; Tổ chuyên môn: {TO}; Đơn vị công tác: {TRUONG}.
+Chức danh nghề nghiệp: ……………………………… Mã số: ……………
+Hiện hưởng lương: bậc …, hệ số …… kể từ ngày …/…/……; Phụ cấp thâm niên vượt khung (nếu có): …%.
+Căn cứ Thông tư số 08/2013/TT-BNV ngày 31/7/2013 của Bộ Nội vụ (được sửa đổi, bổ sung bởi Thông tư số 03/2021/TT-BNV) và Quy chế nâng lương của đơn vị, tính đến ngày …/…/{NAM} tôi đã đủ thời gian giữ bậc … tháng.
+Trong thời gian giữ bậc, tôi luôn hoàn thành nhiệm vụ được giao, không vi phạm kỷ luật; kết quả đánh giá, xếp loại viên chức các năm như sau:
+#TB: Năm học|Kết quả đánh giá, xếp loại|Danh hiệu thi đua (nếu có)
+#TB: ……………|……………|……………
+#TB: ……………|……………|……………
+#TB: ……………|……………|……………
+Tôi làm đơn này kính đề nghị Hội đồng xét nâng lương và Hiệu trưởng xem xét, đề nghị cấp có thẩm quyền nâng bậc lương thường xuyên cho tôi lên bậc …, hệ số …… kể từ ngày …/…/{NAM}.
+Tôi xin cam đoan những nội dung kê khai trên là đúng sự thật.
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA THỦ TRƯỞNG ĐƠN VỊ|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn đề nghị nâng bậc lương trước thời hạn do lập thành tích xuất sắc | Lương & chế độ | nang luong truoc han, nang luong truoc thoi han, thanh tich xuat sac, nlth
+#QH
+#T: ĐƠN ĐỀ NGHỊ NÂNG BẬC LƯƠNG TRƯỚC THỜI HẠN
+#S: (Do lập thành tích xuất sắc trong thực hiện nhiệm vụ)
+#K: Kính gửi: - Hội đồng xét nâng lương {TRUONG};
+#K: - Hiệu trưởng {TRUONG}.
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……
+Chức vụ: {CHUCVU}; Tổ chuyên môn: {TO}; Môn giảng dạy: {MON}.
+Chức danh nghề nghiệp: ……………………………… Mã số: ……………
+Hiện hưởng lương: bậc …, hệ số …… kể từ ngày …/…/……; thời điểm xét nâng bậc thường xuyên lần sau: …/…/……
+Căn cứ Thông tư số 08/2013/TT-BNV ngày 31/7/2013 của Bộ Nội vụ (được sửa đổi, bổ sung bởi Thông tư số 03/2021/TT-BNV) và Quy chế nâng bậc lương trước thời hạn của đơn vị;
+Trong thời gian giữ bậc hiện hưởng, tôi đã lập được các thành tích sau:
+#TB: STT|Thành tích, danh hiệu, hình thức khen thưởng|Số, ngày quyết định|Cấp ra quyết định
+#TB: 1|……………………………|……………|……………
+#TB: 2|……………………………|……………|……………
+#TB: 3|……………………………|……………|……………
+Tôi làm đơn này kính đề nghị Hội đồng xét nâng lương và Hiệu trưởng xem xét, đề nghị cấp có thẩm quyền nâng bậc lương trước thời hạn … tháng cho tôi, lên bậc …, hệ số …… kể từ ngày …/…/{NAM}.
+Hồ sơ kèm theo: bản sao các quyết định khen thưởng; phiếu đánh giá, xếp loại viên chức các năm trong thời gian giữ bậc.
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA THỦ TRƯỞNG ĐƠN VỊ|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn đề nghị nâng lương trước thời hạn khi có thông báo nghỉ hưu | Lương & chế độ | nang luong truoc han nghi huu, thong bao nghi huu, nghi huu
+#QH
+#T: ĐƠN ĐỀ NGHỊ NÂNG BẬC LƯƠNG TRƯỚC THỜI HẠN
+#S: (Đối với viên chức đã có thông báo nghỉ hưu)
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……
+Chức vụ: {CHUCVU}; Đơn vị công tác: {TRUONG}.
+Hiện hưởng lương: bậc …, hệ số …… kể từ ngày …/…/……; chưa xếp bậc lương cuối cùng trong chức danh nghề nghiệp.
+Tôi đã có Thông báo nghỉ hưu số …… ngày …/…/…… của ……………………; thời điểm nghỉ hưu: …/…/……
+Căn cứ Thông tư số 08/2013/TT-BNV ngày 31/7/2013 của Bộ Nội vụ (được sửa đổi, bổ sung bởi Thông tư số 03/2021/TT-BNV), tính đến thời điểm nghỉ hưu tôi còn thiếu … tháng để được nâng bậc lương thường xuyên; trong thời gian giữ bậc tôi luôn hoàn thành nhiệm vụ và không bị kỷ luật.
+Tôi làm đơn này kính đề nghị Hiệu trưởng xem xét, đề nghị cấp có thẩm quyền nâng bậc lương trước thời hạn cho tôi lên bậc …, hệ số …… kể từ ngày …/…/{NAM}.
+Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA THỦ TRƯỞNG ĐƠN VỊ|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn đề nghị hưởng phụ cấp thâm niên vượt khung | Lương & chế độ | tham nien vuot khung, tnvk, phu cap vuot khung, bac cuoi
+#QH
+#T: ĐƠN ĐỀ NGHỊ HƯỞNG PHỤ CẤP THÂM NIÊN VƯỢT KHUNG
+#K: Kính gửi: - Hội đồng xét nâng lương {TRUONG};
+#K: - Hiệu trưởng {TRUONG}.
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……
+Chức vụ: {CHUCVU}; Tổ chuyên môn: {TO}.
+Chức danh nghề nghiệp: ……………………………… Mã số: ……………
+Đã xếp bậc lương cuối cùng: bậc …/…, hệ số …… kể từ ngày …/…/……
+Hiện hưởng phụ cấp thâm niên vượt khung: …% kể từ ngày …/…/…… (ghi "chưa hưởng" nếu lần đầu).
+Căn cứ Thông tư số 04/2005/TT-BNV ngày 05/01/2005 của Bộ Nội vụ hướng dẫn thực hiện chế độ phụ cấp thâm niên vượt khung và các văn bản hướng dẫn hiện hành, tính đến ngày …/…/{NAM} tôi đã đủ thời gian … tháng để được hưởng (hoặc nâng mức) phụ cấp thâm niên vượt khung. Trong thời gian này tôi luôn hoàn thành nhiệm vụ, không bị kỷ luật.
+Tôi làm đơn này kính đề nghị xem xét, đề nghị cấp có thẩm quyền cho tôi được hưởng phụ cấp thâm niên vượt khung …% kể từ ngày …/…/{NAM}.
+Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA THỦ TRƯỞNG ĐƠN VỊ|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn đề nghị hưởng phụ cấp thâm niên nhà giáo | Lương & chế độ | tham nien nha giao, phu cap tham nien, tham nien nghe, 77/2021
+#QH
+#T: ĐƠN ĐỀ NGHỊ HƯỞNG (NÂNG MỨC) PHỤ CẤP THÂM NIÊN NHÀ GIÁO
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……
+Chức vụ: {CHUCVU}; Môn giảng dạy: {MON}; Đơn vị công tác: {TRUONG}.
+Ngày bắt đầu tham gia giảng dạy, giáo dục có đóng bảo hiểm xã hội bắt buộc: …/…/……
+Các khoảng thời gian không được tính hưởng phụ cấp thâm niên (nghỉ không lương, tạm đình chỉ công tác…): ………………………………
+Hiện hưởng phụ cấp thâm niên: …% kể từ ngày …/…/……
+Căn cứ Nghị định số 77/2021/NĐ-CP ngày 01/8/2021 của Chính phủ quy định chế độ phụ cấp thâm niên đối với nhà giáo và các văn bản hướng dẫn hiện hành, tính đến ngày …/…/{NAM} tôi đã đủ … năm công tác.
+Tôi làm đơn này kính đề nghị Hiệu trưởng xem xét, đề nghị cấp có thẩm quyền cho tôi được hưởng phụ cấp thâm niên nhà giáo …% kể từ ngày …/…/{NAM}.
+Hồ sơ kèm theo: quyết định tuyển dụng/hợp đồng làm việc; sổ bảo hiểm xã hội (bản sao) …
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA THỦ TRƯỞNG ĐƠN VỊ|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Bản tự nhận xét trong thời gian giữ bậc (hồ sơ nâng lương) | Lương & chế độ | tu nhan xet, ban kiem diem nang luong, ho so nang luong, giu bac
+#QH
+#T: BẢN TỰ NHẬN XÉT, ĐÁNH GIÁ
+#S: Trong thời gian giữ bậc lương từ …/…/…… đến …/…/{NAM}
+Họ và tên: {HOTEN}; Chức vụ: {CHUCVU}; Tổ: {TO}; Đơn vị: {TRUONG}.
+Hiện hưởng lương: bậc …, hệ số ……; Đề nghị nâng lên: bậc …, hệ số …… kể từ ngày …/…/{NAM}.
+#H: 1. Phẩm chất chính trị, đạo đức, lối sống
+……………………………………………………………………………………………
+#H: 2. Ý thức tổ chức kỷ luật, tác phong, lề lối làm việc
+……………………………………………………………………………………………
+#H: 3. Kết quả thực hiện nhiệm vụ chuyên môn được giao
+……………………………………………………………………………………………
+#H: 4. Kết quả đánh giá, xếp loại và thành tích đạt được
+#TB: Năm học|Xếp loại viên chức|Danh hiệu thi đua, khen thưởng
+#TB: ……………|……………|……………
+#TB: ……………|……………|……………
+#H: 5. Tự nhận xét chung
+Trong thời gian giữ bậc, bản thân không vi phạm kỷ luật; đủ điều kiện đề nghị nâng bậc lương theo quy định.
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA TỔ CHUYÊN MÔN|NGƯỜI TỰ NHẬN XÉT={HOTEN}
+
+@@ Đơn đề nghị xếp lại lương do thay đổi trình độ đào tạo | Lương & chế độ | xep lai luong, chuyen ngach, nang chuan, bang dai hoc, chuyen chuc danh
+#QH
+#T: ĐƠN ĐỀ NGHỊ XẾP LẠI LƯƠNG
+#S: (Do thay đổi trình độ đào tạo/chức danh nghề nghiệp)
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……
+Chức vụ: {CHUCVU}; Môn giảng dạy: {MON}; Đơn vị công tác: {TRUONG}.
+Chức danh nghề nghiệp hiện giữ: ……………………………… Mã số: ……; bậc …, hệ số …… kể từ ngày …/…/……
+Ngày …/…/……, tôi đã tốt nghiệp ……………………… chuyên ngành ……………………… tại ……………………… (bằng số ……… cấp ngày …/…/……), phù hợp với vị trí việc làm đang đảm nhiệm.
+Tôi làm đơn này kính đề nghị Hiệu trưởng xem xét, đề nghị cấp có thẩm quyền xếp lại lương/bổ nhiệm vào chức danh nghề nghiệp ……………………… theo quy định hiện hành.
+Hồ sơ kèm theo: bản sao văn bằng, bảng điểm (có chứng thực); quyết định cử đi học (nếu có).
+Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: Ý KIẾN CỦA HIỆU TRƯỞNG|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn đề nghị giải quyết chế độ hưu trí | Lương & chế độ | nghi huu, che do huu tri, ve huu, luong huu, bhxh
+#QH
+#T: ĐƠN ĐỀ NGHỊ GIẢI QUYẾT CHẾ ĐỘ HƯU TRÍ
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: {HOTEN}; Sinh ngày: …/…/……; Giới tính: ……
+Số định danh cá nhân/CCCD: ……………………; Mã số BHXH: ……………………
+Chức vụ: {CHUCVU}; Đơn vị công tác: {TRUONG}.
+Tổng thời gian đóng bảo hiểm xã hội đến ngày …/…/……: … năm … tháng.
+Đến ngày …/…/……, tôi đủ điều kiện về tuổi và thời gian đóng bảo hiểm xã hội để nghỉ hưu theo quy định của Bộ luật Lao động và Luật Bảo hiểm xã hội hiện hành.
+Tôi làm đơn này kính đề nghị Hiệu trưởng làm thủ tục giải quyết cho tôi được nghỉ hưu hưởng chế độ hưu trí kể từ ngày …/…/……
+Nơi đăng ký nhận lương hưu: ………………………………………………………
+Trong thời gian chờ nghỉ hưu, tôi xin cam kết hoàn thành nhiệm vụ và bàn giao đầy đủ công việc, hồ sơ, tài sản được giao.
+#R: {DIADANH}, {NGAY}
+#KY2: Ý KIẾN CỦA HIỆU TRƯỞNG|NGƯỜI LÀM ĐƠN={HOTEN}
+
+@@ Đơn xin chuyển lớp | Học sinh & phụ huynh | chuyen lop, xin chuyen lop, doi lop
+#QH
+#T: ĐƠN XIN CHUYỂN LỚP
+#K: Kính gửi: - Ban giám hiệu {TRUONG};
+#K: - Giáo viên chủ nhiệm lớp …… và lớp ……
+Tôi tên là: ……………………………… Số điện thoại: ………………
+Là cha/mẹ (người giám hộ) của học sinh: ……………………………… Sinh ngày: …/…/……
+Hiện đang học lớp: …… - năm học {NAMHOC}, {TRUONG}.
+Nay tôi làm đơn này kính đề nghị Ban giám hiệu cho con tôi được chuyển từ lớp …… sang học lớp …… kể từ ngày …/…/{NAM}.
+Lý do: ……………………………………………………………………………………………
+(VD: thay đổi môn học/cụm chuyên đề lựa chọn; phù hợp lịch học, đưa đón; nguyện vọng học tập …)
+Gia đình cam kết phối hợp với nhà trường và giáo viên chủ nhiệm lớp mới để con ổn định học tập, chấp hành tốt nội quy.
+Kính mong Ban giám hiệu xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY3: DUYỆT CỦA BAN GIÁM HIỆU|Ý KIẾN GVCN LỚP ĐANG HỌC|NGƯỜI LÀM ĐƠN
+
+@@ Đơn xin chuyển trường trong tỉnh | Học sinh & phụ huynh | chuyen truong trong tinh, chuyen truong cung tinh, chuyen den, chuyen di
+#QH
+#T: ĐƠN XIN CHUYỂN TRƯỜNG
+#S: (Dùng cho học sinh chuyển trường trong cùng tỉnh/thành phố)
+#K: Kính gửi: - Hiệu trưởng trường ……………………………… (trường nơi chuyển đến);
+#K: - Hiệu trưởng {TRUONG} (trường nơi chuyển đi).
+Tôi tên là: ……………………………… Số điện thoại: ………………
+Hiện trú tại: ……………………………………………………………………………
+Là cha/mẹ (người giám hộ) của học sinh: ……………………………… Sinh ngày: …/…/……
+Hiện đang học lớp: …… - năm học {NAMHOC} tại {TRUONG}.
+Kết quả học tập, rèn luyện năm học trước/học kỳ gần nhất: Học tập: ………; Rèn luyện: ………
+Môn học lựa chọn/cụm chuyên đề học tập (đối với THPT): ……………………………………
+Nay tôi làm đơn này kính đề nghị cho con tôi được chuyển đến học lớp …… tại trường ……………………………… thuộc tỉnh/thành phố …………… kể từ ngày …/…/{NAM}.
+Lý do: ……………………………………………………………………………… (gia đình chuyển nơi cư trú, …)
+Hồ sơ kèm theo: học bạ (bản chính); bản sao giấy khai sinh; giấy tờ chứng minh nơi cư trú (nếu có) và các giấy tờ khác theo quy định hiện hành về chuyển trường.
+Tôi xin cam kết thực hiện đúng quy định về chuyển trường và tiếp nhận học sinh.
+#R: {DIADANH}, {NGAY}
+#KY3: Ý KIẾN TRƯỜNG NƠI ĐI|Ý KIẾN TIẾP NHẬN CỦA TRƯỜNG NƠI ĐẾN|NGƯỜI LÀM ĐƠN
+
+@@ Đơn xin chuyển trường ngoài tỉnh | Học sinh & phụ huynh | chuyen truong ngoai tinh, chuyen truong khac tinh, chuyen di tinh khac
+#QH
+#T: ĐƠN XIN CHUYỂN TRƯỜNG
+#S: (Dùng cho học sinh chuyển trường đến tỉnh/thành phố khác)
+#K: Kính gửi: - Hiệu trưởng trường ……………………………… tỉnh/thành phố ……………… (trường nơi chuyển đến);
+#K: - Hiệu trưởng {TRUONG} (trường nơi chuyển đi).
+Tôi tên là: ……………………………… Số điện thoại: ………………
+Nơi cư trú hiện nay: ……………………………………………………………………
+Nơi cư trú mới (nơi chuyển đến): ………………………………………………………
+Là cha/mẹ (người giám hộ) của học sinh: ……………………………… Sinh ngày: …/…/……
+Hiện đang học lớp: …… - năm học {NAMHOC} tại {TRUONG}, {COQUAN}.
+Kết quả học tập, rèn luyện năm học trước/học kỳ gần nhất: Học tập: ………; Rèn luyện: ………
+Môn học lựa chọn/cụm chuyên đề học tập (đối với THPT): ……………………………………
+Ngoại ngữ đang học: …………… (hệ … năm)
+Nay tôi làm đơn này kính đề nghị cho con tôi được chuyển đến học lớp …… tại trường ………………………………, tỉnh/thành phố …………… kể từ ngày …/…/{NAM}.
+Lý do: ……………………………………………………………………………… (gia đình chuyển nơi cư trú, bố/mẹ chuyển công tác, …)
+Hồ sơ kèm theo: học bạ (bản chính); bản sao giấy khai sinh; giấy tờ chứng minh việc chuyển nơi cư trú hoặc chuyển công tác của cha/mẹ (nếu có); giấy giới thiệu chuyển trường và các giấy tờ khác theo quy định hiện hành.
+Tôi xin cam kết thực hiện đúng quy định về chuyển trường và tiếp nhận học sinh.
+#R: {DIADANH}, {NGAY}
+#KY3: Ý KIẾN TRƯỜNG NƠI ĐI|Ý KIẾN TIẾP NHẬN CỦA TRƯỜNG NƠI ĐẾN|NGƯỜI LÀM ĐƠN
+
+@@ Đơn trình bày hoàn cảnh khó khăn của học sinh | Học sinh & phụ huynh | hoan canh kho khan, gia dinh kho khan, xin ho tro, hoc bong, xac nhan hoan canh
+#QH
+#T: ĐƠN TRÌNH BÀY HOÀN CẢNH KHÓ KHĂN
+#K: Kính gửi: - Ban giám hiệu {TRUONG};
+#K: - Giáo viên chủ nhiệm lớp {LOP}.
+Tôi tên là: ……………………………… Sinh năm: ……… Nghề nghiệp: ………………
+Nơi cư trú: ……………………………………………………………………………… Số điện thoại: ………………
+Là cha/mẹ (người giám hộ) của học sinh: ……………………………… Sinh ngày: …/…/…… Lớp: {LOP}.
+Tôi xin trình bày hoàn cảnh gia đình như sau:
+- Số nhân khẩu trong gia đình: … người; số người trong độ tuổi lao động: … người; số con đang đi học: … cháu.
+- Thu nhập chính của gia đình: ………………………………………… (bình quân khoảng ………… đồng/người/tháng).
+- Gia đình thuộc diện: ☐ Hộ nghèo ☐ Hộ cận nghèo ☐ Mồ côi cha/mẹ ☐ Bố/mẹ ốm đau, bệnh tật dài ngày ☐ Gặp thiên tai, hỏa hoạn ☐ Khác: ………
+- Hoàn cảnh cụ thể: ……………………………………………………………………………
+……………………………………………………………………………………………………
+Vì hoàn cảnh nêu trên, gia đình gặp nhiều khó khăn trong việc chăm lo cho con học tập. Tôi làm đơn này kính mong Ban giám hiệu, giáo viên chủ nhiệm và các tổ chức, nhà hảo tâm quan tâm, xem xét hỗ trợ cho con tôi (học bổng, sách vở, đồ dùng học tập, quần áo …) để con có điều kiện tiếp tục đến trường.
+Tôi xin cam đoan những nội dung trình bày trên là đúng sự thật và xin chịu trách nhiệm trước pháp luật.
+Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY3: XÁC NHẬN CỦA UBND XÃ/PHƯỜNG|XÁC NHẬN CỦA GVCN|NGƯỜI LÀM ĐƠN
+
+@@ Đơn đề nghị hỗ trợ học phí (học sinh trường tư thục, dân lập) | Học sinh & phụ huynh | ho tro hoc phi, truong tu thuc, dan lap, nghi dinh 238
+#QH
+#T: ĐƠN ĐỀ NGHỊ HỖ TRỢ HỌC PHÍ
+#S: (Dùng cho học sinh học tại cơ sở giáo dục dân lập, tư thục)
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Họ và tên cha/mẹ (người giám hộ): ……………………………… Số định danh cá nhân/CCCD: ……………………
+Là cha/mẹ (người giám hộ) của học sinh: ……………………………… Sinh ngày: …/…/……
+Hiện đang học lớp: {LOP} - năm học {NAMHOC} tại {TRUONG}.
+Nơi cư trú: ……………………………………………………………………………………
+Căn cứ Nghị định số 238/2025/NĐ-CP của Chính phủ quy định về chính sách học phí, miễn, giảm, hỗ trợ học phí, hỗ trợ chi phí học tập và giá dịch vụ trong lĩnh vực giáo dục, đào tạo và các văn bản hướng dẫn hiện hành, tôi làm đơn này đề nghị nhà trường xem xét, lập hồ sơ đề nghị cơ quan có thẩm quyền hỗ trợ học phí cho con tôi theo quy định.
+Hình thức nhận hỗ trợ: ☐ Tiền mặt ☐ Chuyển khoản: Số tài khoản ……………………… Ngân hàng ………………………
+Hồ sơ kèm theo (nếu có): ……………………………………………………………………
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI LÀM ĐƠN
+
+@@ Đơn đề nghị hỗ trợ chi phí học tập | Học sinh & phụ huynh | ho tro chi phi hoc tap, ho ngheo, mo coi, khuyet tat, nghi dinh 238
+#QH
+#T: ĐƠN ĐỀ NGHỊ HỖ TRỢ CHI PHÍ HỌC TẬP
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Họ và tên cha/mẹ (người giám hộ): ……………………………… Số định danh cá nhân/CCCD: ……………………
+Là cha/mẹ (người giám hộ) của học sinh: ……………………………… Sinh ngày: …/…/……
+Hiện đang học lớp: {LOP} - năm học {NAMHOC} tại {TRUONG}.
+Nơi cư trú: ……………………………………………………………………………………
+Thuộc đối tượng: …………………………………………………………… (mồ côi cả cha lẫn mẹ; khuyết tật; con hộ nghèo, hộ cận nghèo; …)
+Căn cứ Nghị định số 238/2025/NĐ-CP của Chính phủ và các văn bản hướng dẫn hiện hành, tôi làm đơn này đề nghị được xem xét hỗ trợ chi phí học tập cho con tôi theo quy định.
+Hồ sơ kèm theo: …………………………………………………………… (giấy tờ chứng minh thuộc đối tượng)
+#R: {DIADANH}, {NGAY}
+#KYD: NGƯỜI LÀM ĐƠN
+
+@@ Đơn xin miễn học (miễn đánh giá) môn Giáo dục thể chất | Học sinh & phụ huynh | mien the duc, giao duc the chat, mien hoc the duc, suc khoe
+#QH
+#T: ĐƠN XIN MIỄN HỌC MÔN GIÁO DỤC THỂ CHẤT
+#K: Kính gửi: - Ban giám hiệu {TRUONG};
+#K: - Giáo viên chủ nhiệm lớp {LOP}.
+Tôi tên là: ……………………………… là cha/mẹ (người giám hộ) của học sinh: ……………………………… Lớp: {LOP}.
+Do tình trạng sức khỏe: ……………………………………………………………… (theo xác nhận của cơ sở y tế ………………………), con tôi không thể tham gia học tập, rèn luyện môn Giáo dục thể chất.
+Tôi làm đơn này kính đề nghị nhà trường cho con tôi được miễn học (miễn đánh giá) môn Giáo dục thể chất: ☐ Học kỳ I ☐ Học kỳ II ☐ Cả năm học {NAMHOC}, theo quy định hiện hành.
+Hồ sơ kèm theo: giấy xác nhận/hồ sơ bệnh án của cơ sở y tế.
+Kính mong nhà trường xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY3: DUYỆT CỦA BAN GIÁM HIỆU|Ý KIẾN CỦA GVCN|NGƯỜI LÀM ĐƠN
+
+@@ Đơn xin học lại (tiếp tục đi học) | Học sinh & phụ huynh | xin hoc lai, tiep tuc di hoc, bo hoc, quay lai truong
+#QH
+#T: ĐƠN XIN TIẾP TỤC ĐI HỌC
+#K: Kính gửi: Ban giám hiệu {TRUONG}
+Tôi tên là: ……………………………… là cha/mẹ (người giám hộ) của học sinh: ……………………………… Sinh ngày: …/…/……
+Con tôi trước đây học lớp …… năm học …………… tại ………………………………, đã nghỉ học từ ngày …/…/……
+Lý do nghỉ học: ………………………………………………………………………………
+Nay hoàn cảnh đã ổn định, gia đình và con có nguyện vọng được trở lại tiếp tục học tập. Tôi làm đơn này kính đề nghị Ban giám hiệu cho con tôi được vào học lớp …… năm học {NAMHOC}.
+Gia đình cam kết phối hợp chặt chẽ với nhà trường, động viên con chuyên cần, chấp hành tốt nội quy.
+Hồ sơ kèm theo: học bạ; bản sao giấy khai sinh; …
+Kính mong Ban giám hiệu xem xét, giải quyết. Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: DUYỆT CỦA BAN GIÁM HIỆU|NGƯỜI LÀM ĐƠN
+
+@@ Đơn đề nghị xác nhận là học sinh của trường | Học sinh & phụ huynh | xac nhan hoc sinh, giay xac nhan dang hoc, xac nhan dang hoc
+#QH
+#T: ĐƠN ĐỀ NGHỊ XÁC NHẬN
+#S: (V/v xác nhận học sinh đang học tại trường)
+#K: Kính gửi: Hiệu trưởng {TRUONG}
+Tôi tên là: ……………………………… là cha/mẹ (người giám hộ) của học sinh: ……………………………… Sinh ngày: …/…/……
+Nơi cư trú: ……………………………………………………………………………………
+Hiện đang học lớp: {LOP} - năm học {NAMHOC} tại {TRUONG}.
+Tôi làm đơn này kính đề nghị nhà trường xác nhận con tôi hiện đang là học sinh của trường để bổ sung hồ sơ: ……………………………………… (hưởng chế độ chính sách, bảo hiểm, giảm trừ gia cảnh, …)
+Tôi xin chân thành cảm ơn!
+#R: {DIADANH}, {NGAY}
+#KY2: XÁC NHẬN CỦA NHÀ TRƯỜNG|NGƯỜI LÀM ĐƠN

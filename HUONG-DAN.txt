@@ -1,0 +1,66 @@
+﻿========================================================================
+WORDFIX PRO AI 2.3 - GEMINI EDITION (Dành cho Microsoft Word trên Windows)
+========================================================================
+Tác giả   : Phạm Bá Nhật Minh
+Đơn vị    : Trường THPT Đắk Mil, Tỉnh Lâm Đồng
+Điện thoại: 0935983240 (Hỗ trợ / Zalo)
+
+------------------------------------------------------------------------
+1. CÀI ĐẶT / NÂNG CẤP
+------------------------------------------------------------------------
+- CÁCH KHUYÊN DÙNG: Chạy tệp WordFixPro_Setup_v2.3.exe và làm theo trình cài đặt. Bộ cài đã kèm sẵn add-in nên KHÔNG cần bật "Trust access to the VBA project object model".
+- Cách thủ công (khi không có tệp EXE):
+- Lưu tất cả tài liệu và giải nén toàn bộ thư mục WordFixPro vào một vị trí cố định trên máy (giữ nguyên thư mục icons kèm theo).
+- Mở Word > File > Options > Trust Center > Trust Center Settings > Macro Settings:
+  Tạm tích chọn "Trust access to the VBA project object model", nhấn OK.
+  (Nếu máy cơ quan khóa quyền này, liên hệ quản trị viên CNTT; không tắt các thiết lập bảo mật Office khác.)
+- Đóng TẤT CẢ cửa sổ Microsoft Word.
+- Chạy tệp Setup.cmd (không cần quyền Admin với thư mục Startup mặc định).
+- Mở lại Word, trên thanh công cụ sẽ xuất hiện tab "WordFix Pro" với đầy đủ biểu tượng màu sắc sinh động.
+- Nên quay lại Macro Settings bỏ tích "Trust access to the VBA project object model" sau khi cài xong.
+- Khi nâng cấp, bản WordFixPro.dotm cũ được sao lưu tự động trong %LOCALAPPDATA%\WordFixPro.
+
+------------------------------------------------------------------------
+2. CÁC CHỨC NĂNG TRÊN TAB WORDFIX PRO
+------------------------------------------------------------------------
+Nhóm 1: Sửa bố cục & Khoảng trắng (Hoạt động ngoại tuyến)
+- Sửa phân trang bảng: Khắc phục hiện tượng bảng bị nhảy sang trang mới để lại khoảng trắng lớn phía trên. Xử lý cả bảng có ô trộn dọc (merged cells) và bảng lồng nhau; giữ nguyên ngắt trang thủ công và hàng tiêu đề lặp.
+- Sửa chuyên sâu: Đặt lại thuộc tính phân trang của đoạn văn thường và bảng (vẫn giữ thông minh thuộc tính Heading cho đề mục để không bị rớt cuối trang), có tùy chọn xóa dấu ngắt trang thủ công. Không xóa Section Break.
+- Xóa khoảng trắng thừa: Gộp nhiều dấu cách liên tiếp thành 1, xóa dấu cách đầu/cuối đoạn, xóa khoảng trắng thừa trước dấu câu (, . ; : ! ? ) ]) và thu gọn dòng trống thừa. Áp dụng cả đầu trang, chân trang, hộp văn bản và chú thích.
+- Chuẩn hóa NĐ30: Đặt thể thức theo Nghị định 30/2020/NĐ-CP: khổ A4, lề trên/dưới 2 cm, trái 3 cm, phải 1,5 cm; phông Times New Roman cỡ 13 hoặc 14; đoạn nội dung căn đều, thụt đầu dòng 1,27 cm, cách đoạn sau 6 pt, giãn dòng 1,15. Không đổi tiêu đề, bảng, danh sách, ký hiệu và công thức. Quốc hiệu, tên cơ quan, số ký hiệu cần căn chỉnh riêng theo mẫu.
+
+Nhóm 2: Gemini AI tiếng Việt (Cần Internet & API Key cá nhân)
+- Cấu hình Gemini: Mở Google AI Studio (https://aistudio.google.com/apikey) tạo API key cá nhân, dán vào ô nhập, chọn mô hình (mặc định gemini-2.5-flash hoặc bấm "Tải danh sách model" để lấy model khả dụng), nhấn "Thử kết nối" -> "Lưu cấu hình".
+- Soát lỗi vùng chọn: Bôi đen đoạn văn bản cần kiểm tra rồi bấm nút này.
+- Soát lỗi toàn bài: Tự động chia lô soát lỗi toàn bộ nội dung chính (tối đa 300.000 ký tự/lần, gồm cả văn bản trong bảng).
+- Khi chạy AI sẽ có cửa sổ tiến độ và nút "Dừng lại" (giữ nguyên kết quả các lô đã xử lý xong). Sau đó mở Bảng duyệt đề xuất cho phép xem ngữ cảnh, tick chọn lỗi cần sửa, chỉnh lại từ đề xuất và nhấn "Áp dụng".
+- Sửa hàng loạt: Mọi chỗ trong bài có cùng một lỗi được gom vào một dòng (cột "Số chỗ"). Tick dòng đó là sửa tất cả cùng lúc; sửa lại đề xuất ở dòng đó cũng áp dụng cho tất cả.
+- Bỏ qua từ: Chọn một dòng rồi bấm "Bỏ qua từ này..." để luôn coi từ đó là đúng ở các lần soát sau (tên riêng, từ địa phương, thuật ngữ). Bấm "Danh sách bỏ qua..." để xem/thêm/xóa. Danh sách lưu tại %LOCALAPPDATA%\WordFixPro\ignore-words.txt.
+
+Nhóm 3: Thông tin & Hỗ trợ
+- Hướng dẫn: Mở cửa sổ hướng dẫn sử dụng chi tiết trực tiếp trong Word.
+- Tác giả: Hiển thị thông tin tác giả Phạm Bá Nhật Minh - THPT Đắk Mil, Tỉnh Lâm Đồng - SĐT 0935983240.
+
+------------------------------------------------------------------------
+3. AN TOÀN, RIÊNG TƯ & GỠ CÀI ĐẶT
+------------------------------------------------------------------------
+- Không tự động lưu đè tài liệu. Mọi thao tác đều bọc trong 1 bước Undo (Ctrl+Z để hoàn tác, Ctrl+S để lưu khi đã hài lòng).
+- Thay thế AI tự động giữ nguyên định dạng hỗn hợp (đậm/nghiêng/màu) xung quanh chữ được sửa và bỏ qua trường động, công thức, hyperlink, chú thích.
+- Không chạy trên tài liệu đang bật Track Changes hoặc đang khóa bảo vệ (Protected / Read-only).
+- API key được mã hóa bằng DPAPI theo tài khoản Windows tại %LOCALAPPDATA%\WordFixPro\gemini.json. Không chia sẻ API key và không gửi dữ liệu mật/hồ sơ cá nhân học sinh trên gói miễn phí.
+- Gỡ cài đặt: Đóng Word, chạy Uninstall.cmd để xóa add-in, script trợ giúp, biểu tượng và key đã lưu (tài liệu và các bản sao lưu DOTM vẫn giữ nguyên).
+
+------------------------------------------------------------------------
+4. KHẮC PHỤC SỰ CỐ THƯỜNG GẶP
+------------------------------------------------------------------------
+- Nếu cài đặt báo lỗi tại bước "Truy cập VBProject": kiểm tra lại mục Trust access trong Trust Center đã bật chưa và chắc chắn đã đóng hết cửa sổ Word.
+- Nếu cài đặt lỗi bước khác, kiểm tra tệp %LOCALAPPDATA%\WordFixPro\setup-error.log và liên hệ tác giả Phạm Bá Nhật Minh (SĐT/Zalo: 0935983240) — lưu ý không gửi kèm API key.
+- Nếu API Gemini báo 404: vào Cấu hình Gemini -> bấm "Tải danh sách model" để chọn mô hình khác phù hợp với key của bạn.
+- Nếu báo 429: tạm vượt hạn mức gọi miễn phí, chờ ít giây rồi thử lại hoặc chia nhỏ vùng chọn.
+
+MẪU VĂN BẢN (nhóm "Mẫu văn bản" trên thẻ WordFix Pro)
+- Bấm "Thông tin đơn vị" một lần để nhập cơ quan chủ quản, tên trường, viết tắt số ký hiệu, địa danh, hiệu trưởng, họ tên, chức vụ, tổ, môn, lớp chủ nhiệm, điện thoại, email.
+- Bấm "Mẫu văn bản": 100 mẫu chia 10 nhóm (đơn từ, kế hoạch, giảng dạy, biên bản, báo cáo, quyết định, tờ trình - công văn - thông báo, giấy tờ hành chính, học sinh & phụ huynh, thi đua - đoàn thể - sự kiện).
+- Gõ từ khóa vào ô tìm kiếm (có dấu hoặc không dấu), chọn nhóm, xem trước rồi bấm "Tạo văn bản mới" (khổ A4, lề NĐ30) hoặc "Chèn vào vị trí con trỏ". Nhấp đúp vào mẫu cũng tạo văn bản mới.
+- Thông tin đơn vị, ngày tháng, năm học được tự điền; ô chưa cấu hình hiện dấu "……" để điền tay.
+- Mẫu của tôi: bôi đen nội dung trong tài liệu, nhập tên rồi bấm "Lưu mẫu của tôi". Có thể dùng {TRUONG}, {HOTEN}, {TO}, {MON}, {LOP}, {NGAY}, {NAMHOC}... trong mẫu để tự điền.
