@@ -13,11 +13,8 @@ Private Const WFU_GITHUB_REPO As String = "minhnhatvn21/tinichword"
 ' De trong = khong gui thong ke.
 Private Const WFU_STATS_URL As String = "https://script.google.com/macros/s/AKfycbw73NxEvCIWGrZsB_ALqtuRHgEsFCHNQP5RG4ts6oDTL4wUi_zu-FEgssbH3wpk15uB_A/exec"
 
-Private mReq As Object          ' yeu cau dang chay (bat dong bo)
-Private mReqKind As String      ' "update" | "stats"
-Private mReqStart As Date
-Private mReqManual As Boolean
-Private mSentUsage As String    ' so lieu dang gui, xoa khi gui thanh cong
+Private mBusy As Boolean        ' dang gui/kiem tra (tranh chay chong)
+Private mStarted As Boolean     ' da len lich kiem tra khi khoi dong
 Private mCounts As Object       ' Scripting.Dictionary: id nut -> so lan bam
 
 ' ===================================================================== RIBBON
@@ -35,21 +32,37 @@ RunFail:
     WFP_MsgW «Không chạy được chức năng: » & target & vbCrLf & Err.Description, vbExclamation
 End Sub
 
+' Ribbon nap xong: du phong neu AutoExec khong chay.
+Public Sub WFU_RibbonLoad(ByVal ribbon As Office.IRibbonUI)
+    WFU_Log "RibbonLoad"
+    WFU_ScheduleStartup
+End Sub
+
 Public Sub WFU_RibbonCheckUpdate(ByVal control As Office.IRibbonControl)
     WFU_Track control.ID
+    If WFU_StatsEnabled() Then WFU_SendStats "manual"
     WFU_CheckUpdate True
 End Sub
 
 Public Sub WFU_RibbonPrivacy(ByVal control As Office.IRibbonControl)
-    Dim on1 As Boolean, ans As VbMsgBoxResult, msg As String
-    on1 = WFU_StatsEnabled()
+    Dim ans As VbMsgBoxResult, msg As String, lastRes As String
     msg = «WordFix Pro gửi thống kê ẩn danh để tác giả biết số máy đang dùng, phiên bản và chức năng nào được dùng nhiều.» & vbCrLf & vbCrLf & _
         «Dữ liệu gửi: mã cài đặt ngẫu nhiên, phiên bản WordFix Pro, phiên bản Word/Windows, tên máy tính, tên trường (nếu đã nhập ở Thông tin đơn vị), số lần bấm từng nút.» & vbCrLf & _
         «KHÔNG gửi: nội dung tài liệu, tên tệp, API key Gemini, mật khẩu.» & vbCrLf & vbCrLf
-    If on1 Then
-        msg = msg & «Trạng thái: ĐANG BẬT.» & vbCrLf & «Bạn có muốn TẮT gửi thống kê?»
-        ans = WFP_MsgW(msg, vbYesNo + vbQuestion + vbDefaultButton2)
-        If ans = vbYes Then WFU_SetStats False
+    lastRes = WFU_IniGet("stats_result")
+    If Len(lastRes) = 0 Then lastRes = «chưa gửi lần nào»
+    If Len(WFU_STATS_URL) = 0 Then
+        WFP_MsgW msg & «Bản cài này chưa cấu hình máy chủ thống kê nên không gửi dữ liệu.», vbInformation
+    ElseIf WFU_StatsEnabled() Then
+        msg = msg & «Trạng thái: ĐANG BẬT.» & vbCrLf & «Lần gửi gần nhất: » & lastRes & vbCrLf & vbCrLf & _
+            «Yes = Gửi thử ngay     No = TẮT thống kê     Cancel = Đóng»
+        ans = WFP_MsgW(msg, vbYesNoCancel + vbQuestion + vbDefaultButton3)
+        If ans = vbYes Then
+            WFU_SendStats "manual"
+            WFP_MsgW «Kết quả gửi: » & WFU_IniGet("stats_result"), vbInformation
+        ElseIf ans = vbNo Then
+            WFU_SetStats False
+        End If
     Else
         msg = msg & «Trạng thái: ĐANG TẮT.» & vbCrLf & «Bạn có muốn BẬT gửi thống kê để ủng hộ tác giả?»
         ans = WFP_MsgW(msg, vbYesNo + vbQuestion)
@@ -59,23 +72,40 @@ End Sub
 
 ' ===================================================================== KHOI DONG
 
-' Word tu chay AutoExec cua template trong thu muc STARTUP. Hoan 15 giay de Word mo xong.
+' Word tu chay AutoExec cua template trong thu muc STARTUP. Hoan vai giay de Word mo xong.
 Public Sub AutoExec()
-    On Error Resume Next
-    Application.OnTime Now + TimeSerial(0, 0, 15), "WordFixUpdateModule.WFU_StartupJob"
+    WFU_Log "AutoExec"
+    WFU_ScheduleStartup
+End Sub
+
+Private Sub WFU_ScheduleStartup()
+    If mStarted Then Exit Sub
+    mStarted = True
+    On Error GoTo NoTimer
+    Application.OnTime Now + TimeSerial(0, 0, 10), "WFU_StartupJob"
+    Exit Sub
+NoTimer:
+    WFU_Log "OnTime loi: " & Err.Description
 End Sub
 
 Public Sub WFU_StartupJob()
     Dim today As String
-    On Error Resume Next
+    On Error GoTo Fail
+    WFU_Log "StartupJob"
     WFU_FirstRunNotice
     today = Format$(Date, "yyyy-mm-dd")
-    If WFU_IniGet("last_check") = today Then Exit Sub
-    WFU_IniSet "last_check", today
-    ' Gui thong ke truoc (nhanh), kiem tra cap nhat sau khi xong.
-    If Not WFU_SendStats(IIf(Len(WFU_IniGet("first_sent")) = 0, "install", "daily")) Then
+    ' Thong ke: moi ngay 1 lan, chi danh dau khi gui THANH CONG (lan dau = "install").
+    If WFU_StatsEnabled() And WFU_IniGet("last_stats") <> today Then
+        WFU_SendStats IIf(Len(WFU_IniGet("first_sent")) = 0, "install", "daily")
+    End If
+    ' Cap nhat: moi ngay 1 lan.
+    If WFU_IniGet("last_check") <> today Then
+        WFU_IniSet "last_check", today
         WFU_CheckUpdate False
     End If
+    Exit Sub
+Fail:
+    WFU_Log "StartupJob loi: " & Err.Description
 End Sub
 
 ' ===================================================================== THONG KE
@@ -117,12 +147,10 @@ Private Sub WFU_FirstRunNotice()
     WFU_IniSet "stats", IIf(ans = vbYes, "1", "0")
 End Sub
 
-' Tra ve True neu da bat dau gui (ket qua xu ly o WFU_Poll).
+' Gui thong ke; ket qua ghi vao telemetry.ini (stats_result) va stats.log.
 Private Function WFU_SendStats(ByVal ev As String) As Boolean
-    Dim body As String, usage As String
-    On Error GoTo Fail
+    Dim body As String, usage As String, st As Long, txt As String, errMsg As String
     If Not WFU_StatsEnabled() Then Exit Function
-    If Not mReq Is Nothing Then Exit Function
     usage = WFU_CountsJson()
     body = "{""id"":" & WFU_J(WFU_InstallId()) & _
         ",""ev"":" & WFU_J(ev) & _
@@ -132,20 +160,62 @@ Private Function WFU_SendStats(ByVal ev As String) As Boolean
         ",""pc"":" & WFU_J(Environ$("COMPUTERNAME")) & _
         ",""org"":" & WFU_J(WFU_OrgName()) & _
         ",""usage"":" & usage & "}"
-    Set mReq = CreateObject("WinHttp.WinHttpRequest.5.1")
-    mReq.SetTimeouts 5000, 5000, 10000, 15000
-    mReq.Open "POST", WFU_STATS_URL, True
-    mReq.SetRequestHeader "Content-Type", "text/plain; charset=utf-8"
-    mReq.Send body
-    mReqKind = "stats"
-    mSentUsage = usage
-    mReqStart = Now
-    mReqManual = False
-    WFU_SchedulePoll
-    WFU_SendStats = True
+    txt = WFU_Http("POST", WFU_STATS_URL, body, st, errMsg)
+    If st >= 200 And st < 400 And Len(errMsg) = 0 Then
+        WFU_ClearSent usage
+        WFU_IniSet "first_sent", Format$(Now, "yyyy-mm-dd hh:nn")
+        WFU_IniSet "last_stats", Format$(Date, "yyyy-mm-dd")
+        WFU_IniSet "stats_result", Format$(Now, "dd/mm/yyyy hh:nn") & « - thành công (» & ev & ")"
+        WFU_SendStats = True
+    Else
+        If Len(errMsg) = 0 Then errMsg = "HTTP " & st & " " & Left$(txt, 120)
+        WFU_IniSet "stats_result", Format$(Now, "dd/mm/yyyy hh:nn") & « - LỖI: » & errMsg
+    End If
+    WFU_Log "stats " & ev & ": HTTP " & st & " " & errMsg
+End Function
+
+' Goi HTTP bat dong bo, cho toi da 20 giay nhung van xu ly giao dien (DoEvents) de Word khong bi treo.
+Private Function WFU_Http(ByVal method As String, ByVal url As String, ByVal body As String, ByRef st As Long, ByRef errMsg As String) As String
+    Dim req As Object, t0 As Date
+    st = 0
+    errMsg = ""
+    If mBusy Then
+        errMsg = "busy"
+        Exit Function
+    End If
+    mBusy = True
+    On Error GoTo Fail
+    Set req = CreateObject("WinHttp.WinHttpRequest.5.1")
+    req.SetTimeouts 5000, 5000, 10000, 15000
+    req.Option(6) = True    ' WinHttpRequestOption_EnableRedirects (Apps Script tra 302)
+    req.Open method, url, True
+    req.SetRequestHeader "User-Agent", "WordFixPro/" & WFU_VERSION
+    If method = "POST" Then
+        req.SetRequestHeader "Content-Type", "text/plain; charset=utf-8"
+        req.Send body
+    Else
+        req.SetRequestHeader "Accept", "application/vnd.github+json"
+        req.Send
+    End If
+    t0 = Now
+    Do
+        If req.WaitForResponse(0.2) Then Exit Do
+        DoEvents
+        If DateDiff("s", t0, Now) > 20 Then
+            req.Abort
+            errMsg = «hết thời gian chờ»
+            GoTo Done
+        End If
+    Loop
+    st = req.Status
+    WFU_Http = req.ResponseText
+Done:
+    mBusy = False
     Exit Function
 Fail:
-    Set mReq = Nothing
+    errMsg = Err.Description
+    If Len(errMsg) = 0 Then errMsg = «không kết nối được»
+    mBusy = False
 End Function
 
 Private Function WFU_InstallId() As String
@@ -237,79 +307,16 @@ End Sub
 ' ===================================================================== CAP NHAT
 
 Public Sub WFU_CheckUpdate(ByVal manual As Boolean)
-    On Error GoTo Fail
-    If Not mReq Is Nothing Then
-        If manual Then WFP_MsgW «Đang kiểm tra, vui lòng thử lại sau vài giây.», vbInformation
-        Exit Sub
-    End If
-    Set mReq = CreateObject("WinHttp.WinHttpRequest.5.1")
-    mReq.SetTimeouts 5000, 5000, 10000, 15000
-    mReq.Open "GET", "https://api.github.com/repos/" & WFU_GITHUB_REPO & "/releases/latest", True
-    mReq.SetRequestHeader "Accept", "application/vnd.github+json"
-    mReq.SetRequestHeader "User-Agent", "WordFixPro/" & WFU_VERSION
-    mReq.Send
-    mReqKind = "update"
-    mReqStart = Now
-    mReqManual = manual
+    Dim st As Long, txt As String, errMsg As String
     If manual Then Application.StatusBar = «WordFix Pro: đang kiểm tra bản cập nhật...»
-    WFU_SchedulePoll
-    Exit Sub
-Fail:
-    Set mReq = Nothing
-    If manual Then WFP_MsgW «Không kết nối được máy chủ cập nhật. Kiểm tra Internet.» & vbCrLf & Err.Description, vbExclamation
-End Sub
-
-Private Sub WFU_SchedulePoll()
-    Application.OnTime Now + TimeSerial(0, 0, 1), "WordFixUpdateModule.WFU_Poll"
-End Sub
-
-' Kiem tra ket qua yeu cau bat dong bo moi giay, toi da 25 giay. Khong chan giao dien Word.
-Public Sub WFU_Poll()
-    Dim done As Boolean, st As Long, txt As String, kind As String, manual As Boolean
-    On Error GoTo Fail
-    If mReq Is Nothing Then Exit Sub
-    done = mReq.WaitForResponse(0)
-    If Not done Then
-        If DateDiff("s", mReqStart, Now) > 25 Then
-            WFU_FailReq
-            Exit Sub
-        End If
-        WFU_SchedulePoll
+    txt = WFU_Http("GET", "https://api.github.com/repos/" & WFU_GITHUB_REPO & "/releases/latest", "", st, errMsg)
+    If manual Then Application.StatusBar = ""
+    WFU_Log "update: HTTP " & st & " " & errMsg
+    If Len(errMsg) > 0 Then
+        If manual Then WFP_MsgW «Không kết nối được máy chủ cập nhật (GitHub). Kiểm tra Internet rồi thử lại.» & vbCrLf & errMsg, vbExclamation
         Exit Sub
     End If
-    st = mReq.Status
-    txt = mReq.ResponseText
-    kind = mReqKind
-    manual = mReqManual
-    Set mReq = Nothing
-    If kind = "stats" Then
-        If st >= 200 And st < 400 Then
-            WFU_ClearSent mSentUsage
-            WFU_IniSet "first_sent", Format$(Now, "yyyy-mm-dd hh:nn")
-        End If
-        WFU_CheckUpdate False
-    Else
-        WFU_HandleRelease st, txt, manual
-    End If
-    Exit Sub
-Fail:
-    WFU_FailReq
-End Sub
-
-' Huy yeu cau loi/qua han (thu tuc rieng de On Error Resume Next co hieu luc).
-Private Sub WFU_FailReq()
-    Dim kind As String, manual As Boolean
-    On Error Resume Next
-    kind = mReqKind
-    manual = mReqManual
-    If Not mReq Is Nothing Then mReq.Abort
-    Set mReq = Nothing
-    If kind = "stats" Then
-        WFU_CheckUpdate False
-    ElseIf manual Then
-        Application.StatusBar = ""
-        WFP_MsgW «Không kết nối được máy chủ cập nhật (GitHub). Kiểm tra Internet rồi thử lại.», vbExclamation
-    End If
+    WFU_HandleRelease st, txt, manual
 End Sub
 
 Private Sub WFU_HandleRelease(ByVal st As Long, ByVal txt As String, ByVal manual As Boolean)
@@ -450,4 +457,18 @@ Public Sub WFU_IniSet(ByVal k As String, ByVal v As String)
     Next i
     If Not found Then out = out & k & "=" & v & vbCrLf
     WFP_WriteText WFU_IniPath(), out
+End Sub
+
+' Ghi nhat ky chan doan vao %LOCALAPPDATA%\WordFixPro\stats.log (khong chua du lieu ca nhan).
+Private Sub WFU_Log(ByVal msg As String)
+    Dim f As Integer, path As String
+    On Error Resume Next
+    path = WFP_DataDir() & "\stats.log"
+    If Len(Dir$(path)) > 0 Then
+        If FileLen(path) > 65536 Then Kill path
+    End If
+    f = FreeFile
+    Open path For Append As #f
+    Print #f, Format$(Now, "yyyy-mm-dd hh:nn:ss") & " v" & WFU_VERSION & " " & msg
+    Close #f
 End Sub

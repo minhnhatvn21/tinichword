@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- WordFix Pro AI 2.3 - Tác giả: Phạm Bá Nhật Minh (THPT Đắk Mil, Tỉnh Lâm Đồng - SĐT: 0935983240) -->
-<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui" onLoad="WFU_RibbonLoad">
   <ribbon>
     <tabs>
       <tab id="WFP_Tab" label="WordFix Pro">
