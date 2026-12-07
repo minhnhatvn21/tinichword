@@ -7,7 +7,7 @@ Option Explicit
 ' Phu thuoc: WFPU, WFP_MsgW, WFP_DataDir, WFP_ReadText, WFP_WriteText (WordFixAIModule).
 
 ' ====== CAU HINH (sua khi phat hanh) ======
-Public Const WFU_VERSION As String = "2.3.0"
+Public Const WFU_VERSION As String = "2.3.1"
 Private Const WFU_GITHUB_REPO As String = "minhnhatvn21/tinichword"
 ' Dan URL Web App cua Google Apps Script vao day (dang https://script.google.com/macros/s/XXXX/exec).
 ' De trong = khong gui thong ke.
