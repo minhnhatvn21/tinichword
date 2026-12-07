@@ -3,7 +3,7 @@
  * Tac gia: Pham Ba Nhat Minh
  *
  * Cai dat (xem docs/HUONG-DAN-THONG-KE.md):
- *  1. Tao Google Sheet moi > Tien ich mo rong > Apps Script > dan tep nay (Code.gs) va Dashboard.html.
+ *  1. Tao Google Sheet moi > Tien ich mo rong > Apps Script > xoa het, dan TOAN BO tep nay vao Ma.gs (khong can tep HTML rieng).
  *  2. Project Settings > Script Properties: them ADMIN_KEY = mot chuoi bi mat dai (chi ban biet).
  *  3. Deploy > New deployment > Web app: Execute as "Me", Who has access "Anyone" > Deploy.
  *  4. Dan URL /exec vao WFU_STATS_URL trong WordFixUpdate.bas.
@@ -113,7 +113,8 @@ function doGet(e) {
   if (!key || !e || !e.parameter || e.parameter.key !== key) {
     return text_('WordFix Pro stats server: ok');
   }
-  var t = HtmlService.createTemplateFromFile('Dashboard');
+  // Giao dien nam ngay trong tep nay (DASHBOARD_HTML) nen chi can dan MOT tep Code.gs.
+  var t = HtmlService.createTemplate(DASHBOARD_HTML);
   t.stats = buildStats_();
   return t.evaluate()
     .setTitle('Thống kê WordFix Pro')
@@ -211,3 +212,114 @@ function setup() {
   sheet_(SHEET_USAGE, USAGE_HEADER);
   Logger.log('Đã tạo sheet. ADMIN_KEY: ' + (PropertiesService.getScriptProperties().getProperty('ADMIN_KEY') ? 'đã đặt' : 'CHƯA ĐẶT'));
 }
+
+// ---------- Giao dien trang thong ke (ban sao cua backend/Dashboard.html) ----------
+var DASHBOARD_HTML = `<!DOCTYPE html>
+<html lang="vi">
+<head>
+<base target="_top">
+<meta charset="utf-8">
+<style>
+  :root { --bg:#f8fafc; --card:#fff; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --accent:#2563eb; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:20px 28px; background:linear-gradient(90deg,#1d4ed8,#2563eb); color:#fff; }
+  header h1 { margin:0; font-size:22px; } header p { margin:4px 0 0; opacity:.85; font-size:13px; }
+  main { padding:20px 28px; max-width:1200px; margin:auto; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; }
+  .tile, .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .tile .v { font-size:30px; font-weight:700; } .tile .l { color:var(--muted); font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:14px; margin-top:14px; }
+  h2 { font-size:15px; margin:0 0 12px; }
+  .bar { display:flex; align-items:center; gap:8px; margin:6px 0; font-size:13px; }
+  .bar .n { width:180px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .bar .t { flex:1; background:#eff6ff; border-radius:4px; height:14px; }
+  .bar .f { background:var(--accent); height:14px; border-radius:4px; }
+  .bar .c { width:54px; text-align:right; font-variant-numeric:tabular-nums; }
+  .cols { display:flex; align-items:flex-end; gap:3px; height:140px; border-bottom:1px solid var(--line); }
+  .cols div { flex:1; background:var(--accent); border-radius:3px 3px 0 0; min-height:1px; }
+  .axis { display:flex; justify-content:space-between; color:var(--muted); font-size:11px; margin-top:4px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; position:sticky; top:0; background:#fff; }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  .scroll { max-height:480px; overflow:auto; }
+  input { padding:6px 10px; border:1px solid var(--line); border-radius:6px; width:260px; margin-bottom:8px; }
+  .empty { color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<? var s = stats; ?>
+<header>
+  <h1>Thống kê WordFix Pro</h1>
+  <p>Cập nhật lúc <?= s.generated ?> · Tải lại trang để xem số liệu mới nhất</p>
+</header>
+<main>
+  <div class="tiles">
+    <div class="tile"><div class="v"><?= s.total ?></div><div class="l">Tổng số máy đã cài</div></div>
+    <div class="tile"><div class="v"><?= s.active7 ?></div><div class="l">Máy hoạt động 7 ngày qua</div></div>
+    <div class="tile"><div class="v"><?= s.active30 ?></div><div class="l">Máy hoạt động 30 ngày qua</div></div>
+    <div class="tile"><div class="v"><?= s.new30 ?></div><div class="l">Cài mới trong 30 ngày</div></div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Số máy hoạt động mỗi ngày (30 ngày)</h2>
+      <? var dk = Object.keys(s.daily); var dmax = 1; dk.forEach(function(k){ if (s.daily[k] > dmax) dmax = s.daily[k]; }); ?>
+      <div class="cols">
+        <? dk.forEach(function(k){ ?><div title="<?= k ?>: <?= s.daily[k] ?> máy" style="height:<?= Math.round(s.daily[k] / dmax * 100) ?>%"></div><? }); ?>
+      </div>
+      <div class="axis"><span><?= dk[0] ?></span><span>Cao nhất: <?= dmax ?></span><span><?= dk[dk.length-1] ?></span></div>
+    </div>
+
+    <div class="card">
+      <h2>Chức năng được dùng nhiều nhất (lượt bấm)</h2>
+      <? if (!s.buttons.length) { ?><p class="empty">Chưa có dữ liệu.</p><? } ?>
+      <? var bmax = s.buttons.length ? s.buttons[0][1] : 1; s.buttons.forEach(function(b){ ?>
+      <div class="bar"><span class="n" title="<?= b[0] ?>"><?= b[0] ?></span><span class="t"><span class="f" style="display:block;width:<?= Math.round(b[1] / bmax * 100) ?>%"></span></span><span class="c"><?= b[1] ?></span></div>
+      <? }); ?>
+    </div>
+
+    <div class="card">
+      <h2>Phiên bản đang dùng (máy hoạt động 30 ngày)</h2>
+      <? if (!s.versions.length) { ?><p class="empty">Chưa có dữ liệu.</p><? } ?>
+      <? var vmax = s.versions.length ? s.versions[0][1] : 1; s.versions.forEach(function(b){ ?>
+      <div class="bar"><span class="n"><?= b[0] ?></span><span class="t"><span class="f" style="display:block;width:<?= Math.round(b[1] / vmax * 100) ?>%"></span></span><span class="c"><?= b[1] ?></span></div>
+      <? }); ?>
+    </div>
+
+    <div class="card">
+      <h2>Đơn vị sử dụng (top 20)</h2>
+      <? if (!s.orgs.length) { ?><p class="empty">Chưa có dữ liệu.</p><? } ?>
+      <? var omax = s.orgs.length ? s.orgs[0][1] : 1; s.orgs.forEach(function(b){ ?>
+      <div class="bar"><span class="n" title="<?= b[0] ?>"><?= b[0] ?></span><span class="t"><span class="f" style="display:block;width:<?= Math.round(b[1] / omax * 100) ?>%"></span></span><span class="c"><?= b[1] ?></span></div>
+      <? }); ?>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:14px">
+    <h2>Danh sách máy đã cài (300 máy hoạt động gần nhất)</h2>
+    <input id="q" placeholder="Lọc theo tên máy, đơn vị, phiên bản..." oninput="filterRows()">
+    <div class="scroll">
+      <table id="tbl">
+        <thead><tr><th>Mã</th><th>Máy tính</th><th>Đơn vị</th><th>Phiên bản</th><th>Word</th><th>Cài lần đầu</th><th>Hoạt động gần nhất</th><th class="num">Số ngày dùng</th><th class="num">Lượt bấm</th></tr></thead>
+        <tbody>
+        <? s.list.forEach(function(r){ ?>
+          <tr><td><?= r.id ?></td><td><?= r.pc ?></td><td><?= r.org ?></td><td><?= r.ver ?></td><td><?= r.word ?></td><td><?= r.first ?></td><td><?= r.last ?></td><td class="num"><?= r.days ?></td><td class="num"><?= r.clicks ?></td></tr>
+        <? }); ?>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+<script>
+function filterRows() {
+  var q = document.getElementById('q').value.toLowerCase();
+  document.querySelectorAll('#tbl tbody tr').forEach(function (tr) {
+    tr.style.display = tr.textContent.toLowerCase().indexOf(q) >= 0 ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
+`;

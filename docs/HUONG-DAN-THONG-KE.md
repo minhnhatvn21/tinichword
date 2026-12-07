@@ -6,9 +6,8 @@ Dữ liệu được lưu trong một Google Sheet của riêng bạn. Trang th�
 
 1. Vào https://sheets.new để tạo bảng tính mới, đặt tên ví dụ **WordFixPro Thống kê**.
 2. Menu **Tiện ích mở rộng > Apps Script**.
-3. Xóa nội dung tệp `Code.gs` có sẵn, dán toàn bộ nội dung `backend/Code.gs`.
-4. Bấm dấu **+** cạnh "Tệp" > **HTML**, đặt tên đúng là `Dashboard` (không gõ .html), dán nội dung `backend/Dashboard.html`.
-5. Bấm **Lưu** (biểu tượng đĩa).
+3. Xóa nội dung tệp `Mã.gs` (Code.gs) có sẵn, dán **toàn bộ** nội dung `backend/Code.gs` (đã chứa sẵn giao diện trang thống kê, không cần tạo tệp HTML riêng).
+4. Bấm **Lưu** (biểu tượng đĩa).
 
 ## Bước 2. Đặt khóa bí mật xem thống kê
 
@@ -55,7 +54,7 @@ Dữ liệu gốc xem trực tiếp trong Google Sheet, có thể tự lọc, v�
 
 ## Khi sửa mã Apps Script
 
-Sau khi sửa `Code.gs`/`Dashboard.html`: **Triển khai > Quản lý triển khai > (biểu tượng bút) > Phiên bản: Phiên bản mới > Triển khai**. Làm vậy URL giữ nguyên, không cần build lại tiện ích.
+Sau khi sửa `Code.gs`: **Triển khai > Quản lý triển khai > (biểu tượng bút) > Phiên bản: Phiên bản mới > Triển khai**. Làm vậy URL giữ nguyên, không cần build lại tiện ích.
 
 ## Dữ liệu tiện ích gửi
 

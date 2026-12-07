@@ -19,8 +19,9 @@ Lần đầu push, Git mở cửa sổ đăng nhập GitHub, bạn đăng nhập
 
 ## 2. Mỗi lần phát hành bản mới
 
-1. Sửa số phiên bản ở **một chỗ**: dòng `Public Const WFU_VERSION As String = "2.3.0"` trong `WordFixUpdate.bas` (ví dụ thành `2.3.1`). Nên sửa luôn chữ phiên bản trong tên bộ cài / tiêu đề nếu muốn.
-2. Build như thường lệ: chạy `installer\BuildSetup.ps1` để có `WordFixPro_Setup_v2.3.exe`.
+1. Tăng số phiên bản ở **một chỗ duy nhất**: dòng `Public Const WFU_VERSION As String = "2.3.1"` trong `WordFixUpdate.bas` (ví dụ thành `2.3.2`). Không sửa số phiên bản ở chỗ khác.
+2. Chạy `installer\BuildSetup.ps1`. Bản build tự ghi số phiên bản này vào bộ cài (tiêu đề, Apps & Features, thuộc tính tệp), vào hộp thoại trong Word, và đặt tên tệp `WordFixPro_Setup_v2.3.2.exe`.
+   Quan trọng: tag Release phải đúng bằng `v` + WFU_VERSION của tệp exe đính kèm. Nếu exe mang số cũ hơn tag, máy cài exe đó sẽ luôn bị báo "có bản mới".
 3. Lưu mã lên GitHub:
    ```
    git add .

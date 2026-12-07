@@ -4,7 +4,30 @@
 $ErrorActionPreference = 'Stop'
 $installerDir = $PSScriptRoot
 $projectDir = Split-Path -Parent $installerDir
-$outExe = Join-Path $projectDir 'WordFixPro_Setup_v2.3.exe'
+# ===== PHIEN BAN: nguon duy nhat la WFU_VERSION trong WordFixUpdate.bas =====
+# Ban build tu dong ghi so phien ban nay vao bo cai (.exe), tieu de, Windows Apps va hop thoai trong Word.
+$updBas = Join-Path $projectDir 'WordFixUpdate.bas'
+$verMatch = [regex]::Match([IO.File]::ReadAllText($updBas), 'WFU_VERSION As String = "(\d+\.\d+\.\d+)"')
+if (!$verMatch.Success) { throw "Không đọc được WFU_VERSION trong WordFixUpdate.bas (dạng \"2.3.1\")." }
+$appVer = $verMatch.Groups[1].Value
+"Phiên bản build: $appVer"
+
+function Set-VersionText([string]$path, [string]$encodingName) {
+    if (!(Test-Path -LiteralPath $path -PathType Leaf)) { return }
+    $text = [IO.File]::ReadAllText($path)
+    $new = [regex]::Replace($text, 'WordFix Pro AI \d+\.\d+(\.\d+)?', "WordFix Pro AI $appVer")
+    $new = [regex]::Replace($new, 'public const string AppVersion = "[^"]*";', "public const string AppVersion = ""$appVer"";")
+    $new = [regex]::Replace($new, 'Assembly(File)?Version\("[^"]*"\)', { param($m) 'Assembly' + $m.Groups[1].Value + 'Version("' + $appVer + '.0")' })
+    if ($new -ne $text) {
+        if ($encodingName -eq 'ascii') { $enc = [Text.Encoding]::ASCII } else { $enc = [Text.UTF8Encoding]::new($true) }
+        [IO.File]::WriteAllText($path, $new, $enc)
+    }
+}
+Set-VersionText (Join-Path $installerDir 'SetupWizard.cs') 'utf8bom'
+Set-VersionText (Join-Path $projectDir 'Setup.ps1') 'utf8bom'
+Set-VersionText (Join-Path $projectDir 'WordFixPro.bas') 'ascii'
+
+$outExe = Join-Path $projectDir "WordFixPro_Setup_v$appVer.exe"
 
 $csc = Join-Path ([Runtime.InteropServices.RuntimeEnvironment]::GetRuntimeDirectory()) 'csc.exe'
 if (!(Test-Path -LiteralPath $csc -PathType Leaf)) {
@@ -90,3 +113,6 @@ try {
 
 $fi = Get-Item -LiteralPath $outExe
 "Đóng gói thành công: $($fi.FullName) ($($fi.Length) bytes)"
+""
+"Khi phát hành: tạo GitHub Release với tag v$appVer và đính kèm tệp $($fi.Name)."
+"Lần build sau nhớ tăng WFU_VERSION trong WordFixUpdate.bas trước (VD $appVer -> phiên bản kế tiếp)."
