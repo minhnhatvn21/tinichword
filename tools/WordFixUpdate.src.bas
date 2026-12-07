@@ -11,7 +11,7 @@ Public Const WFU_VERSION As String = "2.3.1"
 Private Const WFU_GITHUB_REPO As String = "minhnhatvn21/tinichword"
 ' Dan URL Web App cua Google Apps Script vao day (dang https://script.google.com/macros/s/XXXX/exec).
 ' De trong = khong gui thong ke.
-Private Const WFU_STATS_URL As String = "https://script.google.com/macros/s/AKfycbzywQFpbD-WfxFa7NCthLb6hhCVr1tOJnixFYKFqUS6vQ1CWSgCEBGpHx3qNnuV5iGsEg/exec"
+Private Const WFU_STATS_URL As String = "https://script.google.com/macros/s/AKfycbw73NxEvCIWGrZsB_ALqtuRHgEsFCHNQP5RG4ts6oDTL4wUi_zu-FEgssbH3wpk15uB_A/exec"
 
 Private mReq As Object          ' yeu cau dang chay (bat dong bo)
 Private mReqKind As String      ' "update" | "stats"
