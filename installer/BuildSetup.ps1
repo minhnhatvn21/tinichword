@@ -8,7 +8,7 @@ $projectDir = Split-Path -Parent $installerDir
 # Ban build tu dong ghi so phien ban nay vao bo cai (.exe), tieu de, Windows Apps va hop thoai trong Word.
 $updBas = Join-Path $projectDir 'WordFixUpdate.bas'
 $verMatch = [regex]::Match([IO.File]::ReadAllText($updBas), 'WFU_VERSION As String = "(\d+\.\d+\.\d+)"')
-if (!$verMatch.Success) { throw "Không đọc được WFU_VERSION trong WordFixUpdate.bas (dạng \"2.3.1\")." }
+if (!$verMatch.Success) { throw 'Không đọc được WFU_VERSION trong WordFixUpdate.bas (dạng "2.3.1").' }
 $appVer = $verMatch.Groups[1].Value
 "Phiên bản build: $appVer"
 
